@@ -1,0 +1,85 @@
+{
+ "updated": "2026-12-06T12:44:29+0000",
+ "projects": [
+  {
+   "slug": "hanshan-1990-who-killed-the-killer",
+   "title": "Hanshan 1990 — Who Killed the Killer?",
+   "state": "done",
+   "stage": null,
+   "updated": "2026-12-06T12:32:28+0000",
+   "created": "2026-12-05T20:00:45+0000",
+   "duration": 778.98,
+   "shots": 378,
+   "done": 378,
+   "thumb": "thumb.jpg?v=20",
+   "stages": [
+    {
+     "key": "voice",
+     "state": "done"
+    },
+    {
+     "key": "check",
+     "state": "done"
+    },
+    {
+     "key": "stills",
+     "state": "done"
+    },
+    {
+     "key": "render",
+     "state": "done"
+    },
+    {
+     "key": "audio",
+     "state": "done"
+    },
+    {
+     "key": "final",
+     "state": "done"
+    }
+   ],
+   "version": 20,
+   "mode": "case"
+  },
+  {
+   "slug": "never-answer-the-banyan-tree",
+   "title": "Never Answer the Banyan Tree",
+   "state": "done",
+   "stage": null,
+   "updated": "2026-12-06T00:52:13+0700",
+   "created": "2026-12-05T23:53:30+0700",
+   "duration": 21.02,
+   "shots": 10,
+   "done": 10,
+   "thumb": "thumb.jpg?v=4",
+   "stages": [
+    {
+     "key": "voice",
+     "state": "done"
+    },
+    {
+     "key": "check",
+     "state": "done"
+    },
+    {
+     "key": "stills",
+     "state": "done"
+    },
+    {
+     "key": "render",
+     "state": "done"
+    },
+    {
+     "key": "audio",
+     "state": "done"
+    },
+    {
+     "key": "final",
+     "state": "done"
+    }
+   ],
+   "version": 4,
+   "mode": "horror"
+  }
+ ]
+}
