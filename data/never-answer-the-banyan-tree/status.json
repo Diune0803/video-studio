@@ -1,0 +1,392 @@
+{
+ "slug": "never-answer-the-banyan-tree",
+ "title": "Never Answer the Banyan Tree",
+ "engine": "stickman-kinh-di",
+ "created": "2026-12-05T23:53:30+0700",
+ "updated": "2026-12-06T00:52:13+0700",
+ "state": "done",
+ "stage": null,
+ "stages": [
+  {
+   "key": "voice",
+   "label": "Giọng đọc",
+   "state": "done",
+   "detail": "8 câu · 20s · local"
+  },
+  {
+   "key": "check",
+   "label": "Kiểm tra kịch bản",
+   "state": "done",
+   "detail": "10 shot · 21.0s · không cảnh báo"
+  },
+  {
+   "key": "stills",
+   "label": "Ảnh xem trước",
+   "state": "done",
+   "detail": "10 ảnh"
+  },
+  {
+   "key": "render",
+   "label": "Render",
+   "state": "done",
+   "detail": "10/10 shot"
+  },
+  {
+   "key": "audio",
+   "label": "Âm thanh",
+   "state": "done",
+   "detail": "-14.5 LUFS · giọng nổi 11.3 dB"
+  },
+  {
+   "key": "final",
+   "label": "Xuất video",
+   "state": "done",
+   "detail": "Never Answer the Banyan Tree.mp4 · 22 MB"
+  }
+ ],
+ "duration": 21.02,
+ "shots": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 2.93,
+   "set": "banyan",
+   "kind": "state_reveal",
+   "before": "rễ đa trống trong sương",
+   "after": "ngón tay tái bám quanh rễ",
+   "text": "Never answer the banyan tree after midnight.",
+   "vi": null,
+   "viWhole": true,
+   "lines": [
+    "L1"
+   ],
+   "tension": 0.55,
+   "label": null,
+   "hash": "a50f7171980e",
+   "still": "stills/s_001.jpg?v=a50f7171980e",
+   "clip": "clips/c_001.mp4?v=a50f7171980e",
+   "state": "done"
+  },
+  {
+   "n": 2,
+   "start": 2.93,
+   "end": 5.2,
+   "set": "house",
+   "kind": "local_action",
+   "before": "bà đứng nhìn cháu",
+   "after": "bà giơ ngón tay dặn, cháu gật đầu",
+   "text": "That was Grandma's only rule.",
+   "vi": null,
+   "viWhole": true,
+   "lines": [
+    "L2"
+   ],
+   "tension": 0.2,
+   "label": null,
+   "hash": "820777823ff6",
+   "still": "stills/s_002.jpg?v=820777823ff6",
+   "clip": "clips/c_002.mp4?v=820777823ff6",
+   "state": "done"
+  },
+  {
+   "n": 3,
+   "start": 5.2,
+   "end": 7.71,
+   "set": "funeral",
+   "kind": "local_action",
+   "before": "Minh đứng trước di ảnh",
+   "after": "Minh cúi đầu, mắt nhắm",
+   "text": "I broke it the night of her funeral.",
+   "vi": null,
+   "viWhole": true,
+   "lines": [
+    "L3"
+   ],
+   "tension": 0.35,
+   "label": null,
+   "hash": "b18d738a45b5",
+   "still": "stills/s_003.jpg?v=b18d738a45b5",
+   "clip": "clips/c_003.mp4?v=b18d738a45b5",
+   "state": "done"
+  },
+  {
+   "n": 4,
+   "start": 7.71,
+   "end": 9.97,
+   "set": "path",
+   "kind": "local_action",
+   "before": "Minh từ gốc đa đi tới",
+   "after": "Minh đi ngang cổng đình, cầm đèn",
+   "text": "Walking home past the shrine,",
+   "vi": null,
+   "viWhole": false,
+   "lines": [
+    "L4"
+   ],
+   "tension": 0.35,
+   "label": null,
+   "hash": "cebe656334c5",
+   "still": "stills/s_004.jpg?v=cebe656334c5",
+   "clip": "clips/c_004.mp4?v=cebe656334c5",
+   "state": "done"
+  },
+  {
+   "n": 5,
+   "start": 9.97,
+   "end": 12.13,
+   "set": "path",
+   "kind": "state_reveal",
+   "before": "đang bước đi",
+   "after": "khựng lại, mắt mở to, run",
+   "text": "I heard her voice behind me.",
+   "vi": null,
+   "viWhole": false,
+   "lines": [
+    "L4"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "2697de7b5d85",
+   "still": "stills/s_005.jpg?v=2697de7b5d85",
+   "clip": "clips/c_005.mp4?v=2697de7b5d85",
+   "state": "done"
+  },
+  {
+   "n": 6,
+   "start": 12.13,
+   "end": 13.9,
+   "set": "banyan",
+   "kind": "environment",
+   "before": "khe tối giữa hai rễ",
+   "after": "một vệt trắng mờ đứng đó",
+   "text": "\"Minh… come help me.\"",
+   "vi": null,
+   "viWhole": true,
+   "lines": [
+    "L5"
+   ],
+   "tension": 0.75,
+   "label": null,
+   "hash": "4ea59192e7cb",
+   "still": "stills/s_006.jpg?v=4ea59192e7cb",
+   "clip": "clips/c_006.mp4?v=4ea59192e7cb",
+   "state": "done"
+  },
+  {
+   "n": 7,
+   "start": 13.9,
+   "end": 15.8,
+   "set": "path",
+   "kind": "local_action",
+   "before": "quay lưng về phía gốc đa",
+   "after": "quay lại, giơ đèn lên",
+   "text": "\"Grandma?\" I answered.",
+   "vi": null,
+   "viWhole": true,
+   "lines": [
+    "L6"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "5842e23064d7",
+   "still": "stills/s_007.jpg?v=5842e23064d7",
+   "clip": "clips/c_007.mp4?v=5842e23064d7",
+   "state": "done"
+  },
+  {
+   "n": 8,
+   "start": 15.8,
+   "end": 17.97,
+   "set": "path",
+   "kind": "state_reveal",
+   "before": "gốc đa chìm trong bóng tối",
+   "after": "đèn lan ra: bà đứng giữa rễ đa, tóc rủ che mặt",
+   "text": "She was standing under the tree.",
+   "vi": null,
+   "viWhole": true,
+   "lines": [
+    "L7"
+   ],
+   "tension": 0.85,
+   "label": null,
+   "hash": "873f0a558053",
+   "still": "stills/s_008.jpg?v=873f0a558053",
+   "clip": "clips/c_008.mp4?v=873f0a558053",
+   "state": "done"
+  },
+  {
+   "n": 9,
+   "start": 17.97,
+   "end": 19.88,
+   "set": "path",
+   "kind": "state_reveal",
+   "before": "tóc dài che kín mặt",
+   "after": "tóc rẽ ra: mắt đen hốc, nụ cười quá rộng",
+   "text": "But we buried her that morning.",
+   "vi": null,
+   "viWhole": true,
+   "lines": [
+    "L8"
+   ],
+   "tension": 1.0,
+   "label": null,
+   "hash": "1eb371ac8d71",
+   "still": "stills/s_009.jpg?v=1eb371ac8d71",
+   "clip": "clips/c_009.mp4?v=1eb371ac8d71",
+   "state": "done"
+  },
+  {
+   "n": 10,
+   "start": 19.88,
+   "end": 21.02,
+   "set": "black",
+   "kind": "hold",
+   "before": "đen",
+   "after": "đen (vòng về hook)",
+   "text": "",
+   "vi": null,
+   "viWhole": true,
+   "lines": [],
+   "tension": 0.4,
+   "label": null,
+   "hash": "afe4981471d2",
+   "still": "stills/s_010.jpg?v=afe4981471d2",
+   "clip": "clips/c_010.mp4?v=afe4981471d2",
+   "state": "done"
+  }
+ ],
+ "warnings": [],
+ "log": [
+  {
+   "t": "2026-12-05T23:53:30+0700",
+   "msg": "Bắt đầu lượt 1."
+  },
+  {
+   "t": "2026-12-05T23:53:30+0700",
+   "msg": "Tạo giọng đọc…"
+  },
+  {
+   "t": "2026-12-05T23:53:54+0700",
+   "msg": "Chụp ảnh xem trước cho 10 shot…"
+  },
+  {
+   "t": "2026-12-05T23:54:00+0700",
+   "msg": "Dừng ở ảnh xem trước để duyệt storyboard."
+  },
+  {
+   "t": "2026-12-06T00:16:12+0700",
+   "msg": "Bắt đầu lượt 2."
+  },
+  {
+   "t": "2026-12-06T00:16:17+0700",
+   "msg": "Render 10/10 shot (các shot còn lại giữ nguyên)."
+  },
+  {
+   "t": "2026-12-06T00:22:17+0700",
+   "msg": "Xong video. Chờ duyệt."
+  },
+  {
+   "t": "2026-12-06T00:45:03+0700",
+   "msg": "Bắt đầu lượt 3."
+  },
+  {
+   "t": "2026-12-06T00:45:03+0700",
+   "msg": "8 câu chưa có bản dịch tiếng Việt (trường \"vi\"): L1, L2, L3, L4, L5, L6, L7, L8"
+  },
+  {
+   "t": "2026-12-06T00:45:03+0700",
+   "msg": "Chụp ảnh xem trước cho 1 shot…"
+  },
+  {
+   "t": "2026-12-06T00:45:03+0700",
+   "msg": "Lỗi: Lệnh lỗi (1): /usr/bin/python3 /home/hatch/workspace/video-studio/studio/_stills.py /home/hatch/workspace/video-studio/engines/stickman-kinh-di /home/hatch/workspace/video-studio/engines/stickman-kinh-di/examples/dem-cay-da/work/resolved.json /home/hatch/.video-studio/site/data/never-answer-the-banyan-tree/stills 0\nTraceback (most recent call last):\n  File \"/home/hatch/workspace/video-studio/studio/_stills.py\", line 18, in <module>\n    files = asyncio.run(render._stills(R, times, [None] * len(times), tmp / \"f\", 640, 360))\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+  },
+  {
+   "t": "2026-12-06T00:50:43+0700",
+   "msg": "Bắt đầu lượt 4."
+  },
+  {
+   "t": "2026-12-06T00:50:44+0700",
+   "msg": "8 câu chưa có bản dịch tiếng Việt (trường \"vi\"): L1, L2, L3, L4, L5, L6, L7, L8"
+  },
+  {
+   "t": "2026-12-06T00:50:44+0700",
+   "msg": "Chụp ảnh xem trước cho 1 shot…"
+  },
+  {
+   "t": "2026-12-06T00:50:58+0700",
+   "msg": "Render 1/10 shot (các shot còn lại giữ nguyên)."
+  },
+  {
+   "t": "2026-12-06T00:52:13+0700",
+   "msg": "Xong video. Chờ duyệt."
+  }
+ ],
+ "voice": "local",
+ "lufs": -14.5,
+ "balance": 11.3,
+ "preview": "preview.mp4?v=4",
+ "thumb": "thumb.jpg?v=4",
+ "outfile": "/home/hatch/workspace/video-studio/engines/stickman-kinh-di/examples/dem-cay-da/out/Never Answer the Banyan Tree.mp4",
+ "version": 4,
+ "mode": "horror",
+ "lines": [
+  {
+   "id": "L1",
+   "text": "Never answer the banyan tree after midnight.",
+   "vi": null,
+   "start": 0.1,
+   "end": 2.95
+  },
+  {
+   "id": "L2",
+   "text": "That was Grandma's only rule.",
+   "vi": null,
+   "start": 3.05,
+   "end": 5.08
+  },
+  {
+   "id": "L3",
+   "text": "I broke it the night of her funeral.",
+   "vi": null,
+   "start": 5.3,
+   "end": 7.58
+  },
+  {
+   "id": "L4",
+   "text": "Walking home past the shrine, I heard her voice behind me.",
+   "vi": null,
+   "start": 7.86,
+   "end": 12.01
+  },
+  {
+   "id": "L5",
+   "text": "\"Minh… come help me.\"",
+   "vi": null,
+   "start": 12.23,
+   "end": 13.67
+  },
+  {
+   "id": "L6",
+   "text": "\"Grandma?\" I answered.",
+   "vi": null,
+   "start": 14.02,
+   "end": 15.68
+  },
+  {
+   "id": "L7",
+   "text": "She was standing under the tree.",
+   "vi": null,
+   "start": 15.9,
+   "end": 17.69
+  },
+  {
+   "id": "L8",
+   "text": "But we buried her that morning.",
+   "vi": null,
+   "start": 18.07,
+   "end": 19.72
+  }
+ ],
+ "sources": []
+}

@@ -1,0 +1,2412 @@
+{
+ "slug": "hanshan-1990-vi-demo-full",
+ "title": "Hàm Sơn 1990 — Ai đã giết kẻ giết người?",
+ "engine": "stickman-kinh-di",
+ "created": "2026-12-26T10:25:31+0000",
+ "updated": "2026-12-26T11:47:41+0000",
+ "state": "running",
+ "stage": "render",
+ "stages": [
+  {
+   "key": "voice",
+   "label": "Giọng đọc",
+   "state": "done",
+   "detail": "122 câu · 515s · vieneu-thien-minh"
+  },
+  {
+   "key": "check",
+   "label": "Kiểm tra kịch bản",
+   "state": "done",
+   "detail": "66 shot · 516.8s · không cảnh báo"
+  },
+  {
+   "key": "stills",
+   "label": "Ảnh xem trước",
+   "state": "done",
+   "detail": "66 ảnh"
+  },
+  {
+   "key": "render",
+   "label": "Render",
+   "state": "running",
+   "detail": "21/66 shot"
+  },
+  {
+   "key": "audio",
+   "label": "Âm thanh",
+   "state": "todo",
+   "detail": ""
+  },
+  {
+   "key": "final",
+   "label": "Xuất video",
+   "state": "todo",
+   "detail": ""
+  }
+ ],
+ "duration": 516.8,
+ "shots": [
+  {
+   "n": 1,
+   "start": 0.05,
+   "end": 12.13,
+   "set": "hs_demo_field",
+   "kind": "local_action",
+   "before": "cảnh sát bắt đầu đào, máy xúc nghỉ",
+   "after": "xẻng cắm đất xúc lên, máy xúc bắt đầu múc khi lời nhắc tới",
+   "text": "Tháng mười một năm hai nghìn hai mươi. Ngoài thành phố Nghĩa Ô, cảnh sát đào một cái hố suốt bảy mươi tiếng đồng hồ. Ba ngày, ba đêm. Đèn pha chiếu sáng cả cánh đồng. Máy xúc cứ gầu này nối gầu kia.",
+   "vi": "Tháng mười một năm hai nghìn hai mươi. Ngoài thành phố Nghĩa Ô, cảnh sát đào một cái hố suốt bảy mươi tiếng đồng hồ. Ba ngày, ba đêm. Đèn pha chiếu sáng cả cánh đồng. Máy xúc cứ gầu này nối gầu kia.",
+   "viWhole": true,
+   "lines": [
+    "L001",
+    "L002"
+   ],
+   "tension": 0.55,
+   "label": null,
+   "hash": "ba5cfa140017",
+   "still": "stills/s_001.jpg?v=ba5cfa140017",
+   "clip": "clips/c_001.mp4?v=ba5cfa140017",
+   "state": "done"
+  },
+  {
+   "n": 2,
+   "start": 12.13,
+   "end": 22.2,
+   "set": "hs_demo_field",
+   "kind": "local_action",
+   "before": "máy xúc đang múc, người đào quanh hố",
+   "after": "gầu chạm bao tải, cảnh sát ra hiệu dừng, mọi người khựng lại",
+   "text": "Hố sâu bốn, năm mét rồi mà vẫn chưa thấy gì. Cho đến khi gầu máy chạm phải một thứ không phải đất đá. Một bao tải. Bên ngoài còn bọc thêm một lớp ni lông.",
+   "vi": "Hố sâu bốn, năm mét rồi mà vẫn chưa thấy gì. Cho đến khi gầu máy chạm phải một thứ không phải đất đá. Một bao tải. Bên ngoài còn bọc thêm một lớp ni lông.",
+   "viWhole": true,
+   "lines": [
+    "L003",
+    "L004"
+   ],
+   "tension": 0.68,
+   "label": null,
+   "hash": "118c8506abab",
+   "still": "stills/s_002.jpg?v=118c8506abab",
+   "clip": "clips/c_002.mp4?v=118c8506abab",
+   "state": "done"
+  },
+  {
+   "n": 3,
+   "start": 22.2,
+   "end": 26.73,
+   "set": "hs_demo_field",
+   "kind": "local_action",
+   "before": "bao tải còn dưới hố, hai người cầm dây",
+   "after": "kéo bao lên miệng hố, mở ra, người kiểm tra giật mình",
+   "text": "Người ta kéo bao tải lên khỏi hố. Mở ra. Bên trong là hài cốt người.",
+   "vi": "Người ta kéo bao tải lên khỏi hố. Mở ra. Bên trong là hài cốt người.",
+   "viWhole": true,
+   "lines": [
+    "L005"
+   ],
+   "tension": 0.78,
+   "label": null,
+   "hash": "db4df1d462ce",
+   "still": "stills/s_003.jpg?v=db4df1d462ce",
+   "clip": "clips/c_003.mp4?v=db4df1d462ce",
+   "state": "done"
+  },
+  {
+   "n": 4,
+   "start": 26.73,
+   "end": 43.27,
+   "set": "hs_demo_board",
+   "kind": "local_action",
+   "before": "bảng hồ sơ ảnh Lăng, cảnh sát chỉ tay",
+   "after": "đóng dấu TRUY NÃ, Lăng đi khuất, lịch lật 1990 đến 2020",
+   "text": "Giám định xong, cảnh sát biết ngay đó là ai. Lăng Tổ Thanh. Ba mươi năm trước, hắn giết vợ cũ, giết luôn cha mẹ vợ. Ba mạng người. Rồi hắn biến mất. Cảnh sát truy nã hắn suốt ba mươi năm. Trong hồ sơ chỉ có một tấm ảnh đen trắng, bé bằng đốt ngón tay.",
+   "vi": "Giám định xong, cảnh sát biết ngay đó là ai. Lăng Tổ Thanh. Ba mươi năm trước, hắn giết vợ cũ, giết luôn cha mẹ vợ. Ba mạng người. Rồi hắn biến mất. Cảnh sát truy nã hắn suốt ba mươi năm. Trong hồ sơ chỉ có một tấm ảnh đen trắng, bé bằng đốt ngón tay.",
+   "viWhole": true,
+   "lines": [
+    "L006",
+    "L007",
+    "L008"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "bc72c14c0bf6",
+   "still": "stills/s_004.jpg?v=bc72c14c0bf6",
+   "clip": "clips/c_004.mp4?v=bc72c14c0bf6",
+   "state": "done"
+  },
+  {
+   "n": 5,
+   "start": 43.27,
+   "end": 50.03,
+   "set": "hs_yiwu",
+   "kind": "local_action",
+   "before": "phố Nghĩa Ô đông người",
+   "after": "Lăng ôm hàng đi giữa phố, mang tên người khác",
+   "text": "Ba mươi năm ấy, hắn không trốn trong rừng sâu. Hắn sống giữa phố xá đông người, mang tên của một người đàn ông khác.",
+   "vi": "Ba mươi năm ấy, hắn không trốn trong rừng sâu. Hắn sống giữa phố xá đông người, mang tên của một người đàn ông khác.",
+   "viWhole": true,
+   "lines": [
+    "L009"
+   ],
+   "tension": 0.38,
+   "label": null,
+   "hash": "70bec39d62c8",
+   "still": "stills/s_005.jpg?v=70bec39d62c8",
+   "clip": "clips/c_005.mp4?v=70bec39d62c8",
+   "state": "done"
+  },
+  {
+   "n": 6,
+   "start": 50.03,
+   "end": 57.42,
+   "set": "hs_demo_field",
+   "kind": "local_action",
+   "before": "hố trống, bao tải đã kéo lên",
+   "after": "hai người khiêng một bao tải đi, cảnh sát cúi đầu",
+   "text": "Vậy mà khi cảnh sát tìm thấy hắn, hắn đã chết từ sáu năm trước. Chết rồi, còn bị chôn giấu dưới cánh đồng này.",
+   "vi": "Vậy mà khi cảnh sát tìm thấy hắn, hắn đã chết từ sáu năm trước. Chết rồi, còn bị chôn giấu dưới cánh đồng này.",
+   "viWhole": true,
+   "lines": [
+    "L010"
+   ],
+   "tension": 0.72,
+   "label": null,
+   "hash": "5defaa7a6940",
+   "still": "stills/s_006.jpg?v=5defaa7a6940",
+   "clip": "clips/c_006.mp4?v=5defaa7a6940",
+   "state": "done"
+  },
+  {
+   "n": 7,
+   "start": 57.42,
+   "end": 65.19,
+   "set": "hs_demo_field",
+   "kind": "local_action",
+   "before": "mọi người đứng quanh hố, bóng Lăng mờ",
+   "after": "bóng tan dần, câu hỏi ai đã giết kẻ giết người",
+   "text": "Kẻ giết người đã bị giết. Vậy ai là người giết hắn? Muốn hiểu chuyện gì đã xảy ra, phải quay lại ba mươi năm trước.",
+   "vi": "Kẻ giết người đã bị giết. Vậy ai là người giết hắn? Muốn hiểu chuyện gì đã xảy ra, phải quay lại ba mươi năm trước.",
+   "viWhole": true,
+   "lines": [
+    "L011",
+    "L012"
+   ],
+   "tension": 0.8,
+   "label": null,
+   "hash": "c84c20aada45",
+   "still": "stills/s_007.jpg?v=c84c20aada45",
+   "clip": "clips/c_007.mp4?v=c84c20aada45",
+   "state": "done"
+  },
+  {
+   "n": 8,
+   "start": 65.19,
+   "end": 68.32,
+   "set": "collage",
+   "kind": "local_action",
+   "before": "bản đồ An Huy",
+   "after": "mũi tên chỉ đúng huyện Hàm Sơn",
+   "text": "Huyện Hàm Sơn, tỉnh An Huy. Một vùng quê yên tĩnh, bên cạnh",
+   "vi": "Huyện Hàm Sơn, tỉnh An Huy. Một vùng quê yên tĩnh, bên cạnh hồ Sào rộng lớn.",
+   "viWhole": false,
+   "lines": [
+    "L013"
+   ],
+   "tension": 0.35,
+   "label": null,
+   "hash": "73b10b207e6d",
+   "still": "stills/s_008.jpg?v=73b10b207e6d",
+   "clip": "clips/c_008.mp4?v=73b10b207e6d",
+   "state": "done"
+  },
+  {
+   "n": 9,
+   "start": 68.32,
+   "end": 70.87,
+   "set": "collage",
+   "kind": "local_action",
+   "before": "ảnh vệ tinh hồ Sào",
+   "after": "nhãn hồ Sào hiện rõ",
+   "text": "hồ Sào rộng lớn.",
+   "vi": "Huyện Hàm Sơn, tỉnh An Huy. Một vùng quê yên tĩnh, bên cạnh hồ Sào rộng lớn.",
+   "viWhole": false,
+   "lines": [
+    "L013"
+   ],
+   "tension": 0.35,
+   "label": null,
+   "hash": "0198a580dd53",
+   "still": "stills/s_009.jpg?v=0198a580dd53",
+   "clip": "clips/c_009.mp4?v=0198a580dd53",
+   "state": "done"
+  },
+  {
+   "n": 10,
+   "start": 70.87,
+   "end": 84.25,
+   "set": "hs_xihouse",
+   "kind": "local_action",
+   "before": "ba người trước nhà",
+   "after": "người vợ cũ bước vào nhà cùng cha mẹ",
+   "text": "Ở thị trấn Tiên Tung, có một gia đình ba người sống chung một mái nhà. Người con gái trong nhà từng là vợ của Lăng Tổ Thanh. Hai người đã ly hôn. Sau ly hôn, cô về sống cùng cha mẹ trong căn nhà ấy.",
+   "vi": "Ở thị trấn Tiên Tung, có một gia đình ba người sống chung một mái nhà. Người con gái trong nhà từng là vợ của Lăng Tổ Thanh. Hai người đã ly hôn. Sau ly hôn, cô về sống cùng cha mẹ trong căn nhà ấy.",
+   "viWhole": true,
+   "lines": [
+    "L014",
+    "L015",
+    "L016"
+   ],
+   "tension": 0.32,
+   "label": null,
+   "hash": "02dfab70c4f1",
+   "still": "stills/s_010.jpg?v=02dfab70c4f1",
+   "clip": "clips/c_010.mp4?v=02dfab70c4f1",
+   "state": "done"
+  },
+  {
+   "n": 11,
+   "start": 84.25,
+   "end": 93.36,
+   "set": "hs_workshop",
+   "kind": "local_action",
+   "before": "Lăng ôm hộp đồ nghề",
+   "after": "hai người quay lưng, hôn nhân tan vỡ",
+   "text": "Lăng Tổ Thanh khi ấy khoảng hai mươi bốn tuổi. Hắn làm nghề thợ mộc. Hôn nhân tan vỡ vì sao, hồ sơ không ghi rõ. Không ai nói được chắc chắn.",
+   "vi": "Lăng Tổ Thanh khi ấy khoảng hai mươi bốn tuổi. Hắn làm nghề thợ mộc. Hôn nhân tan vỡ vì sao, hồ sơ không ghi rõ. Không ai nói được chắc chắn.",
+   "viWhole": true,
+   "lines": [
+    "L017",
+    "L018"
+   ],
+   "tension": 0.42,
+   "label": null,
+   "hash": "37f330a536d2",
+   "still": "stills/s_011.jpg?v=37f330a536d2",
+   "clip": "clips/c_011.mp4?v=37f330a536d2",
+   "state": "done"
+  },
+  {
+   "n": 12,
+   "start": 93.36,
+   "end": 105.16,
+   "set": "hs_xihouse",
+   "kind": "local_action",
+   "before": "cảnh sát chạy tới căn nhà lúc rạng sáng",
+   "after": "đứng lặng trước cửa đóng kín",
+   "text": "Rạng sáng mùng bốn tháng sáu năm một nghìn chín trăm chín mươi, công an nhận được tin báo. Vợ cũ của Lăng và cha mẹ cô đã bị giết ngay trong nhà mình. Ba mạng người. Trong một đêm.",
+   "vi": "Rạng sáng mùng bốn tháng sáu năm một nghìn chín trăm chín mươi, công an nhận được tin báo. Vợ cũ của Lăng và cha mẹ cô đã bị giết ngay trong nhà mình. Ba mạng người. Trong một đêm.",
+   "viWhole": true,
+   "lines": [
+    "L019",
+    "L020",
+    "L021"
+   ],
+   "tension": 0.82,
+   "label": null,
+   "hash": "a4d8690a5737",
+   "still": "stills/s_012.jpg?v=a4d8690a5737",
+   "clip": "clips/c_012.mp4?v=a4d8690a5737",
+   "state": "done"
+  },
+  {
+   "n": 13,
+   "start": 105.16,
+   "end": 117.25,
+   "set": "hs_workshop",
+   "kind": "local_action",
+   "before": "cảnh sát cầm hồ sơ",
+   "after": "cúi kiểm tra vật chứng dính máu trên sàn",
+   "text": "Chuyện xảy ra lúc mấy giờ, bằng cách nào, hồ sơ công khai đến nay vẫn không nói. Cảnh sát quay sang khám nhà của chính Lăng Tổ Thanh. Trong nhà hắn, họ tìm thấy nhiều vật chứng dính máu.",
+   "vi": "Chuyện xảy ra lúc mấy giờ, bằng cách nào, hồ sơ công khai đến nay vẫn không nói. Cảnh sát quay sang khám nhà của chính Lăng Tổ Thanh. Trong nhà hắn, họ tìm thấy nhiều vật chứng dính máu.",
+   "viWhole": true,
+   "lines": [
+    "L022",
+    "L023",
+    "L024"
+   ],
+   "tension": 0.68,
+   "label": null,
+   "hash": "71acc9ee46fe",
+   "still": "stills/s_013.jpg?v=71acc9ee46fe",
+   "clip": "clips/c_013.mp4?v=71acc9ee46fe",
+   "state": "done"
+  },
+  {
+   "n": 14,
+   "start": 117.25,
+   "end": 128.65,
+   "set": "hs_demo_board",
+   "kind": "local_action",
+   "before": "cảnh sát chỉ ảnh Lăng",
+   "after": "Lăng đi khuất, nhà trống",
+   "text": "Dấu vết để lại cũng chỉ về một người. Người chồng cũ. Nhưng khi cảnh sát tìm đến, Lăng Tổ Thanh đã biến mất. Không ai biết hắn đi đâu. Không ai biết hắn trốn ở đâu.",
+   "vi": "Dấu vết để lại cũng chỉ về một người. Người chồng cũ. Nhưng khi cảnh sát tìm đến, Lăng Tổ Thanh đã biến mất. Không ai biết hắn đi đâu. Không ai biết hắn trốn ở đâu.",
+   "viWhole": true,
+   "lines": [
+    "L025",
+    "L026",
+    "L027"
+   ],
+   "tension": 0.62,
+   "label": null,
+   "hash": "21941b9e6a08",
+   "still": "stills/s_014.jpg?v=21941b9e6a08",
+   "clip": "clips/c_014.mp4?v=21941b9e6a08",
+   "state": "done"
+  },
+  {
+   "n": 15,
+   "start": 128.65,
+   "end": 141.0,
+   "set": "hs_police",
+   "kind": "local_action",
+   "before": "bìa hồ sơ trên bàn",
+   "after": "cảnh sát viết tên vụ án là ngày tháng",
+   "text": "Vụ án từ đó mang một cái tên rất lạ. Chỉ là một ngày tháng. Một chín chín mươi chấm sáu chấm bốn. Công an Hàm Sơn truy nã hắn. Năm này qua năm khác, hồ sơ vẫn không đóng.",
+   "vi": "Vụ án từ đó mang một cái tên rất lạ. Chỉ là một ngày tháng. Một chín chín mươi chấm sáu chấm bốn. Công an Hàm Sơn truy nã hắn. Năm này qua năm khác, hồ sơ vẫn không đóng.",
+   "viWhole": true,
+   "lines": [
+    "L028",
+    "L029",
+    "L030"
+   ],
+   "tension": 0.5,
+   "label": null,
+   "hash": "8c044f138d9d",
+   "still": "stills/s_015.jpg?v=8c044f138d9d",
+   "clip": "clips/c_015.mp4?v=8c044f138d9d",
+   "state": "done"
+  },
+  {
+   "n": 16,
+   "start": 141.0,
+   "end": 152.27,
+   "set": "hs_demo_board",
+   "kind": "local_action",
+   "before": "Hoàng Chính trước bảng hồ sơ",
+   "after": "cầm tấm ảnh đen trắng nhỏ lên",
+   "text": "Cán bộ Hoàng Chính sau này nói, họ chưa từng từ bỏ vụ án này. Chỉ một tấm ảnh đen trắng duy nhất của Lăng Tổ Thanh. Một gương mặt trẻ. Một cái tên. Chỉ vậy thôi.",
+   "vi": "Cán bộ Hoàng Chính sau này nói, họ chưa từng từ bỏ vụ án này. Chỉ một tấm ảnh đen trắng duy nhất của Lăng Tổ Thanh. Một gương mặt trẻ. Một cái tên. Chỉ vậy thôi.",
+   "viWhole": true,
+   "lines": [
+    "L031",
+    "L032",
+    "L033"
+   ],
+   "tension": 0.48,
+   "label": null,
+   "hash": "8663fcf3eeec",
+   "still": "stills/s_016.jpg?v=8663fcf3eeec",
+   "clip": "clips/c_016.mp4?v=8663fcf3eeec",
+   "state": "done"
+  },
+  {
+   "n": 17,
+   "start": 152.27,
+   "end": 160.62,
+   "set": "hs_road",
+   "kind": "local_action",
+   "before": "cảnh sát cầm ảnh đi đường làng",
+   "after": "đi tìm khắp nơi, đường vắng",
+   "text": "Trong lúc cảnh sát cầm tấm ảnh đi tìm khắp nơi, Lăng đang ở đâu? Câu trả lời nằm ở một gia đình khác. Cách đó rất xa.",
+   "vi": "Trong lúc cảnh sát cầm tấm ảnh đi tìm khắp nơi, Lăng đang ở đâu? Câu trả lời nằm ở một gia đình khác. Cách đó rất xa.",
+   "viWhole": true,
+   "lines": [
+    "L034",
+    "L035"
+   ],
+   "tension": 0.45,
+   "label": null,
+   "hash": "ff5853055f7e",
+   "still": "stills/s_017.jpg?v=ff5853055f7e",
+   "clip": "clips/c_017.mp4?v=ff5853055f7e",
+   "state": "done"
+  },
+  {
+   "n": 18,
+   "start": 160.62,
+   "end": 165.42,
+   "set": "hs_farm",
+   "kind": "local_action",
+   "before": "người lạ đi tới nhà họ Hùng",
+   "after": "dừng trước cửa, tự xưng Tiểu Lý",
+   "text": "Cuối năm một nghìn chín trăm chín mươi, ở Thượng Nhiêu, tỉnh Giang Tây.",
+   "vi": "Cuối năm một nghìn chín trăm chín mươi, ở Thượng Nhiêu, tỉnh Giang Tây.",
+   "viWhole": true,
+   "lines": [
+    "L036"
+   ],
+   "tension": 0.4,
+   "label": null,
+   "hash": "0d337c243d5b",
+   "still": "stills/s_018.jpg?v=0d337c243d5b",
+   "clip": "clips/c_018.mp4?v=0d337c243d5b",
+   "state": "done"
+  },
+  {
+   "n": 19,
+   "start": 165.42,
+   "end": 174.57,
+   "set": "hs_farm",
+   "kind": "local_action",
+   "before": "Lăng cúi đầu trước cửa",
+   "after": "bà Ngô đưa tay mời vào nhà",
+   "text": "Một người ăn xin xuất hiện trước cửa nhà họ Hùng. Hắn tự xưng là Tiểu Lý. Nhà họ Hùng cho hắn vào làm thuê, cho hắn chỗ ăn, chỗ ngủ.",
+   "vi": "Một người ăn xin xuất hiện trước cửa nhà họ Hùng. Hắn tự xưng là Tiểu Lý. Nhà họ Hùng cho hắn vào làm thuê, cho hắn chỗ ăn, chỗ ngủ.",
+   "viWhole": true,
+   "lines": [
+    "L037",
+    "L038"
+   ],
+   "tension": 0.38,
+   "label": null,
+   "hash": "b92337be2c8f",
+   "still": "stills/s_019.jpg?v=b92337be2c8f",
+   "clip": "clips/c_019.mp4?v=b92337be2c8f",
+   "state": "done"
+  },
+  {
+   "n": 20,
+   "start": 174.57,
+   "end": 186.69,
+   "set": "hs_farmroom",
+   "kind": "local_action",
+   "before": "hai chị em đứng cạnh nhau",
+   "after": "ngồi nhìn người lạ trong nhà",
+   "text": "Nhà ấy có hai đứa trẻ. Chị gái tám tuổi, em trai mới sáu tuổi. Cậu em trai tên là Hùng Mỗ Phi. Năm ấy cậu mới sáu tuổi. Không ai trong nhà biết Tiểu Lý thật ra là ai.",
+   "vi": "Nhà ấy có hai đứa trẻ. Chị gái tám tuổi, em trai mới sáu tuổi. Cậu em trai tên là Hùng Mỗ Phi. Năm ấy cậu mới sáu tuổi. Không ai trong nhà biết Tiểu Lý thật ra là ai.",
+   "viWhole": true,
+   "lines": [
+    "L039",
+    "L040",
+    "L041"
+   ],
+   "tension": 0.42,
+   "label": null,
+   "hash": "357bc2ef18e2",
+   "still": "stills/s_020.jpg?v=357bc2ef18e2",
+   "clip": null,
+   "state": "rendering"
+  },
+  {
+   "n": 21,
+   "start": 186.69,
+   "end": 190.71,
+   "set": "hs_farmroom",
+   "kind": "local_action",
+   "before": "Lăng ngồi ăn cơm cùng nhà họ Hùng",
+   "after": "cúi đầu, hai đứa trẻ nhìn hắn",
+   "text": "Cũng không ai biết hắn vừa trốn khỏi một vụ giết ba mạng người.",
+   "vi": "Cũng không ai biết hắn vừa trốn khỏi một vụ giết ba mạng người.",
+   "viWhole": true,
+   "lines": [
+    "L042"
+   ],
+   "tension": 0.55,
+   "label": null,
+   "hash": "f0ab3272ac7e",
+   "still": "stills/s_021.jpg?v=f0ab3272ac7e",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 22,
+   "start": 190.71,
+   "end": 195.35,
+   "set": "hs_farm",
+   "kind": "local_action",
+   "before": "Lăng và bà Ngô xách túi rời nhà",
+   "after": "hai chị em ở lại nhìn theo",
+   "text": "Không lâu sau, hắn đưa bà Ngô, mẹ của hai đứa trẻ, rời khỏi nhà.",
+   "vi": "Không lâu sau, hắn đưa bà Ngô, mẹ của hai đứa trẻ, rời khỏi nhà.",
+   "viWhole": true,
+   "lines": [
+    "L043"
+   ],
+   "tension": 0.5,
+   "label": null,
+   "hash": "be3b1f9c4559",
+   "still": "stills/s_022.jpg?v=be3b1f9c4559",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 23,
+   "start": 195.35,
+   "end": 198.81,
+   "set": "collage",
+   "kind": "local_action",
+   "before": "ảnh thật phố Nghĩa Ô",
+   "after": "nhãn địa điểm hiện rõ",
+   "text": "Hai người đến Nghĩa Ô, tỉnh Chiết Giang, để làm việc.",
+   "vi": "Hai người đến Nghĩa Ô, tỉnh Chiết Giang, để làm việc.",
+   "viWhole": true,
+   "lines": [
+    "L044"
+   ],
+   "tension": 0.35,
+   "label": null,
+   "hash": "512d99051cce",
+   "still": "stills/s_023.jpg?v=512d99051cce",
+   "clip": "clips/c_023.mp4?v=512d99051cce",
+   "state": "done"
+  },
+  {
+   "n": 24,
+   "start": 198.81,
+   "end": 207.91,
+   "set": "hs_farmroom",
+   "kind": "local_action",
+   "before": "hai chị em trước nhà trống",
+   "after": "ngồi ăn cơm nhờ nhà hàng xóm",
+   "text": "Hai chị em bị bỏ lại phía sau. Không mẹ, cũng không cha bên cạnh. Theo lời luật sư sau này, hai chị em ăn cơm trăm nhà, lớn lên nhờ hàng xóm.",
+   "vi": "Hai chị em bị bỏ lại phía sau. Không mẹ, cũng không cha bên cạnh. Theo lời luật sư sau này, hai chị em ăn cơm trăm nhà, lớn lên nhờ hàng xóm.",
+   "viWhole": true,
+   "lines": [
+    "L045",
+    "L046"
+   ],
+   "tension": 0.58,
+   "label": null,
+   "hash": "42b00f97d0b1",
+   "still": "stills/s_024.jpg?v=42b00f97d0b1",
+   "clip": null,
+   "state": "rendering"
+  },
+  {
+   "n": 25,
+   "start": 207.91,
+   "end": 219.89,
+   "set": "hs_yiwu",
+   "kind": "local_action",
+   "before": "Lăng đi giữa phố Nghĩa Ô",
+   "after": "mang tên Hùng Mỗ Mao",
+   "text": "Còn ở Nghĩa Ô, Lăng Tổ Thanh bắt đầu một cuộc đời khác. Hắn lấy tên của chồng bà Ngô. Hùng Mỗ Mao. Hắn là Hùng Mỗ Mao. Một người đàn ông có vợ, có gia đình hẳn hoi.",
+   "vi": "Còn ở Nghĩa Ô, Lăng Tổ Thanh bắt đầu một cuộc đời khác. Hắn lấy tên của chồng bà Ngô. Hùng Mỗ Mao. Hắn là Hùng Mỗ Mao. Một người đàn ông có vợ, có gia đình hẳn hoi.",
+   "viWhole": true,
+   "lines": [
+    "L047",
+    "L048",
+    "L049"
+   ],
+   "tension": 0.42,
+   "label": null,
+   "hash": "f139405ba02e",
+   "still": "stills/s_025.jpg?v=f139405ba02e",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 26,
+   "start": 219.89,
+   "end": 224.35,
+   "set": "hs_hukou",
+   "kind": "local_action",
+   "before": "sổ hộ khẩu mở trên bàn",
+   "after": "bàn tay chỉ từng thành viên hộ",
+   "text": "Hộ khẩu ghi đủ cả nhà. Vợ, con trai, con dâu, rồi đến cháu.",
+   "vi": "Hộ khẩu ghi đủ cả nhà. Vợ, con trai, con dâu, rồi đến cháu.",
+   "viWhole": true,
+   "lines": [
+    "L050"
+   ],
+   "tension": 0.4,
+   "label": null,
+   "hash": "7f1af0e322eb",
+   "still": "stills/s_026.jpg?v=7f1af0e322eb",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 27,
+   "start": 224.35,
+   "end": 236.59,
+   "set": "hs_yiwu",
+   "kind": "local_action",
+   "before": "Lăng đi qua người kiểm tra giấy tờ",
+   "after": "sống giữa phố hơn hai mươi năm",
+   "text": "Không ai đối chiếu gương mặt hắn với tấm ảnh ở Hàm Sơn. Một năm, năm năm, rồi hơn hai mươi năm trôi qua như thế. Hắn sống giữa phố xá đông người. Đi làm, về nhà, như bao người khác.",
+   "vi": "Không ai đối chiếu gương mặt hắn với tấm ảnh ở Hàm Sơn. Một năm, năm năm, rồi hơn hai mươi năm trôi qua như thế. Hắn sống giữa phố xá đông người. Đi làm, về nhà, như bao người khác.",
+   "viWhole": true,
+   "lines": [
+    "L051",
+    "L052",
+    "L053"
+   ],
+   "tension": 0.4,
+   "label": null,
+   "hash": "a92afe38d39f",
+   "still": "stills/s_027.jpg?v=a92afe38d39f",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 28,
+   "start": 236.59,
+   "end": 248.51,
+   "set": "hs_yiwuroom",
+   "kind": "local_action",
+   "before": "Lăng chỉ tay đe dọa trong nhà",
+   "after": "Hùng cúi đầu đứng yên",
+   "text": "Nhưng trong nhà, theo lời khai của Hùng Mỗ Phi, Lăng luôn giữ một lời đe dọa. Hắn nói: tao đã giết vợ cũ và cả nhà vợ ở quê. Mày dám chống lại tao, tao giết cả nhà mày.",
+   "vi": "Nhưng trong nhà, theo lời khai của Hùng Mỗ Phi, Lăng luôn giữ một lời đe dọa. Hắn nói: tao đã giết vợ cũ và cả nhà vợ ở quê. Mày dám chống lại tao, tao giết cả nhà mày.",
+   "viWhole": true,
+   "lines": [
+    "L054",
+    "L055",
+    "L056"
+   ],
+   "tension": 0.72,
+   "label": null,
+   "hash": "94abd41bdc20",
+   "still": "stills/s_028.jpg?v=94abd41bdc20",
+   "clip": "clips/c_028.mp4?v=94abd41bdc20",
+   "state": "done"
+  },
+  {
+   "n": 29,
+   "start": 248.51,
+   "end": 257.27,
+   "set": "hs_police",
+   "kind": "local_action",
+   "before": "Hùng kể lại với cảnh sát",
+   "after": "cảnh sát ghi chép, không có băng ghi âm",
+   "text": "Đó là lời Hùng khai với cảnh sát nhiều năm sau, không phải băng ghi âm. Cậu bé sáu tuổi năm nào lớn lên dưới cái bóng của câu nói ấy.",
+   "vi": "Đó là lời Hùng khai với cảnh sát nhiều năm sau, không phải băng ghi âm. Cậu bé sáu tuổi năm nào lớn lên dưới cái bóng của câu nói ấy.",
+   "viWhole": true,
+   "lines": [
+    "L057",
+    "L058"
+   ],
+   "tension": 0.55,
+   "label": null,
+   "hash": "5b7377a8323e",
+   "still": "stills/s_029.jpg?v=5b7377a8323e",
+   "clip": null,
+   "state": "rendering"
+  },
+  {
+   "n": 30,
+   "start": 257.27,
+   "end": 265.53,
+   "set": "hs_yiwu",
+   "kind": "local_action",
+   "before": "Hùng trưởng thành đi trên phố",
+   "after": "gặp lại mẹ ở Nghĩa Ô",
+   "text": "Đầu những năm hai nghìn mười, Hùng Mỗ Phi đã trưởng thành. Anh ra Nghĩa Ô làm việc, gặp lại mẹ sau nhiều năm xa cách.",
+   "vi": "Đầu những năm hai nghìn mười, Hùng Mỗ Phi đã trưởng thành. Anh ra Nghĩa Ô làm việc, gặp lại mẹ sau nhiều năm xa cách.",
+   "viWhole": true,
+   "lines": [
+    "L059",
+    "L060"
+   ],
+   "tension": 0.36,
+   "label": null,
+   "hash": "0808c5a0dbf6",
+   "still": "stills/s_030.jpg?v=0808c5a0dbf6",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 31,
+   "start": 265.53,
+   "end": 274.74,
+   "set": "hs_yiwuroom",
+   "kind": "local_action",
+   "before": "vợ chồng Hùng dọn về sống chung",
+   "after": "cả nhà cùng một mái, có cả Lăng",
+   "text": "Vợ anh mang thai, rồi sinh con. Cả nhà dọn về sống chung một mái. Dưới mái nhà ấy có bà Ngô, có vợ chồng Hùng, và có cả Lăng.",
+   "vi": "Vợ anh mang thai, rồi sinh con. Cả nhà dọn về sống chung một mái. Dưới mái nhà ấy có bà Ngô, có vợ chồng Hùng, và có cả Lăng.",
+   "viWhole": true,
+   "lines": [
+    "L061",
+    "L062"
+   ],
+   "tension": 0.42,
+   "label": null,
+   "hash": "fd522906265b",
+   "still": "stills/s_031.jpg?v=fd522906265b",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 32,
+   "start": 274.74,
+   "end": 282.11,
+   "set": "hs_yiwu",
+   "kind": "local_action",
+   "before": "vợ Hùng xách túi bỏ nhà đi",
+   "after": "Hùng đi theo tìm vợ",
+   "text": "Rồi năm hai nghìn mười bốn, vợ Hùng bỏ nhà đi. Cô về quê ở Quý Châu. Hùng vội vã đi theo tìm vợ.",
+   "vi": "Rồi năm hai nghìn mười bốn, vợ Hùng bỏ nhà đi. Cô về quê ở Quý Châu. Hùng vội vã đi theo tìm vợ.",
+   "viWhole": true,
+   "lines": [
+    "L063",
+    "L064"
+   ],
+   "tension": 0.58,
+   "label": null,
+   "hash": "0b2c48437620",
+   "still": "stills/s_032.jpg?v=0b2c48437620",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 33,
+   "start": 282.11,
+   "end": 289.8,
+   "set": "hs_gzroom",
+   "kind": "local_action",
+   "before": "cha mẹ vợ nói chuyện với Hùng",
+   "after": "Hùng ôm đầu nghe lý do vợ bỏ đi",
+   "text": "Ở đó, cha mẹ vợ nói cho anh nghe lý do cô bỏ đi. Theo lời Hùng khai, vợ anh nói mình bị Lăng hiếp dâm.",
+   "vi": "Ở đó, cha mẹ vợ nói cho anh nghe lý do cô bỏ đi. Theo lời Hùng khai, vợ anh nói mình bị Lăng hiếp dâm.",
+   "viWhole": true,
+   "lines": [
+    "L065",
+    "L066"
+   ],
+   "tension": 0.68,
+   "label": null,
+   "hash": "2035cbe43c28",
+   "still": "stills/s_033.jpg?v=2035cbe43c28",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 34,
+   "start": 289.8,
+   "end": 301.17,
+   "set": "hs_police",
+   "kind": "local_action",
+   "before": "trang bản án trên bàn",
+   "after": "chỉ dòng ghi nhẹ hơn lời khai",
+   "text": "Nhưng bản án sau này chỉ ghi nhẹ hơn nhiều. Bản án chỉ nói vợ anh bỏ đi vì bị Lăng khi dễ. Hai cách ghi khác nhau. Sự thật đầy đủ thì chưa từng được công bố.",
+   "vi": "Nhưng bản án sau này chỉ ghi nhẹ hơn nhiều. Bản án chỉ nói vợ anh bỏ đi vì bị Lăng khi dễ. Hai cách ghi khác nhau. Sự thật đầy đủ thì chưa từng được công bố.",
+   "viWhole": true,
+   "lines": [
+    "L067",
+    "L068",
+    "L069"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "85b6f7e72d79",
+   "still": "stills/s_034.jpg?v=85b6f7e72d79",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 35,
+   "start": 301.17,
+   "end": 309.78,
+   "set": "hs_yiwuroom",
+   "kind": "local_action",
+   "before": "Hùng quay về nhà ở Nghĩa Ô",
+   "after": "đóng cửa, đèn đêm còn sáng",
+   "text": "Hùng quay về Nghĩa Ô. Mọi thứ từ đó không còn như cũ. Đêm hôm ấy xảy ra chuyện gì, hai nguồn chính thức cũng kể khác nhau.",
+   "vi": "Hùng quay về Nghĩa Ô. Mọi thứ từ đó không còn như cũ. Đêm hôm ấy xảy ra chuyện gì, hai nguồn chính thức cũng kể khác nhau.",
+   "viWhole": true,
+   "lines": [
+    "L070",
+    "L071"
+   ],
+   "tension": 0.66,
+   "label": null,
+   "hash": "440cb16ae40b",
+   "still": "stills/s_035.jpg?v=440cb16ae40b",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 36,
+   "start": 309.78,
+   "end": 313.51,
+   "set": "hs_yiwuroom",
+   "kind": "local_action",
+   "before": "Hùng và Lăng đối diện nhau",
+   "after": "cãi nhau vì chuyện của vợ Hùng",
+   "text": "Bản án nói hai người cãi nhau vì chuyện của vợ Hùng.",
+   "vi": "Bản án nói hai người cãi nhau vì chuyện của vợ Hùng.",
+   "viWhole": true,
+   "lines": [
+    "L072"
+   ],
+   "tension": 0.7,
+   "label": null,
+   "hash": "cbff1c5216d5",
+   "still": "stills/s_036.jpg?v=cbff1c5216d5",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 37,
+   "start": 313.51,
+   "end": 317.98,
+   "set": "hs_yiwuroom",
+   "kind": "local_action",
+   "before": "quanh bàn ăn",
+   "after": "Lăng giơ tay, Hùng đứng bật dậy",
+   "text": "Thông báo của công an lại nói Lăng đánh con trai của Hùng trong bữa ăn.",
+   "vi": "Thông báo của công an lại nói Lăng đánh con trai của Hùng trong bữa ăn.",
+   "viWhole": true,
+   "lines": [
+    "L073"
+   ],
+   "tension": 0.72,
+   "label": null,
+   "hash": "c7ea4b86a6d1",
+   "still": "stills/s_037.jpg?v=c7ea4b86a6d1",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 38,
+   "start": 317.98,
+   "end": 328.15,
+   "set": "hs_police",
+   "kind": "local_action",
+   "before": "hai tờ giấy cạnh nhau",
+   "after": "chỉ hai mốc thời gian khác nhau",
+   "text": "Ngay cả ngày tháng cũng không thống nhất với nhau. Bản án ghi đầu tháng một năm hai nghìn mười bốn. Thông báo của công an lại ghi cuối năm hai nghìn mười bốn.",
+   "vi": "Ngay cả ngày tháng cũng không thống nhất với nhau. Bản án ghi đầu tháng một năm hai nghìn mười bốn. Thông báo của công an lại ghi cuối năm hai nghìn mười bốn.",
+   "viWhole": true,
+   "lines": [
+    "L074",
+    "L075",
+    "L076"
+   ],
+   "tension": 0.62,
+   "label": null,
+   "hash": "7fccac2fdf02",
+   "still": "stills/s_038.jpg?v=7fccac2fdf02",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 39,
+   "start": 328.15,
+   "end": 336.38,
+   "set": "hs_yiwuroom",
+   "kind": "local_action",
+   "before": "Lăng đang ngủ, Hùng đứng bên giường",
+   "after": "Hùng cầm búa buông thõng, không hiện cảnh đánh",
+   "text": "Một đêm, khi Lăng Tổ Thanh đang ngủ, Hùng Mỗ Phi ra tay. Anh dùng búa giết chết người đàn ông đã ám ảnh cả đời mình.",
+   "vi": "Một đêm, khi Lăng Tổ Thanh đang ngủ, Hùng Mỗ Phi ra tay. Anh dùng búa giết chết người đàn ông đã ám ảnh cả đời mình.",
+   "viWhole": true,
+   "lines": [
+    "L077",
+    "L078"
+   ],
+   "tension": 0.85,
+   "label": null,
+   "hash": "b35b64113839",
+   "still": "stills/s_039.jpg?v=b35b64113839",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 40,
+   "start": 336.38,
+   "end": 340.9,
+   "set": "hs_road",
+   "kind": "local_action",
+   "before": "Hùng đào đất một mình trong đêm",
+   "after": "chôn ở vùng núi hoang ngoài Nghĩa Ô",
+   "text": "Sau đó, anh phân xác, rồi đem chôn ở vùng núi hoang ngoài Nghĩa Ô.",
+   "vi": "Sau đó, anh phân xác, rồi đem chôn ở vùng núi hoang ngoài Nghĩa Ô.",
+   "viWhole": true,
+   "lines": [
+    "L079"
+   ],
+   "tension": 0.8,
+   "label": null,
+   "hash": "5601af0a733d",
+   "still": "stills/s_040.jpg?v=5601af0a733d",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 41,
+   "start": 340.9,
+   "end": 348.31,
+   "set": "hs_yiwuroom",
+   "kind": "local_action",
+   "before": "Hùng ngồi một mình cúi đầu",
+   "after": "không nói với ai",
+   "text": "Anh không nói với ai. Không với mẹ. Không với vợ. Sáu năm trôi qua. Không ai biết Lăng Tổ Thanh đang ở đâu.",
+   "vi": "Anh không nói với ai. Không với mẹ. Không với vợ. Sáu năm trôi qua. Không ai biết Lăng Tổ Thanh đang ở đâu.",
+   "viWhole": true,
+   "lines": [
+    "L080",
+    "L081"
+   ],
+   "tension": 0.68,
+   "label": null,
+   "hash": "8afec3d17ec4",
+   "still": "stills/s_041.jpg?v=8afec3d17ec4",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 42,
+   "start": 348.31,
+   "end": 353.09,
+   "set": "hs_road",
+   "kind": "local_action",
+   "before": "cảnh sát cầm tấm ảnh nhỏ",
+   "after": "đứng nhìn đường làng trống vắng",
+   "text": "Ở Hàm Sơn, cảnh sát vẫn cầm tấm ảnh nhỏ đi tìm một người đã chết.",
+   "vi": "Ở Hàm Sơn, cảnh sát vẫn cầm tấm ảnh nhỏ đi tìm một người đã chết.",
+   "viWhole": true,
+   "lines": [
+    "L082"
+   ],
+   "tension": 0.58,
+   "label": null,
+   "hash": "3effff400465",
+   "still": "stills/s_042.jpg?v=3effff400465",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 43,
+   "start": 353.09,
+   "end": 358.48,
+   "set": "hs_police",
+   "kind": "local_action",
+   "before": "mở lại chồng hồ sơ cũ",
+   "after": "phát hiện điều lạ ở Nghĩa Ô",
+   "text": "Năm hai nghìn hai mươi, công an Hàm Sơn rà soát lại các vụ án tồn đọng.",
+   "vi": "Năm hai nghìn hai mươi, công an Hàm Sơn rà soát lại các vụ án tồn đọng.",
+   "viWhole": true,
+   "lines": [
+    "L083"
+   ],
+   "tension": 0.52,
+   "label": null,
+   "hash": "4c6b783dc5f0",
+   "still": "stills/s_043.jpg?v=4c6b783dc5f0",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 44,
+   "start": 358.48,
+   "end": 362.67,
+   "set": "collage",
+   "kind": "local_action",
+   "before": "ảnh thật Nghĩa Ô",
+   "after": "nhãn địa điểm hiện rõ",
+   "text": "Giữa tháng mười năm ấy, họ phát hiện một điều rất lạ ở Nghĩa Ô.",
+   "vi": "Giữa tháng mười năm ấy, họ phát hiện một điều rất lạ ở Nghĩa Ô.",
+   "viWhole": true,
+   "lines": [
+    "L084"
+   ],
+   "tension": 0.35,
+   "label": null,
+   "hash": "b99c2666ce47",
+   "still": "stills/s_044.jpg?v=b99c2666ce47",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 45,
+   "start": 362.67,
+   "end": 371.33,
+   "set": "hs_photo",
+   "kind": "local_action",
+   "before": "hai tấm ảnh đặt cạnh nhau",
+   "after": "đối chiếu gương mặt",
+   "text": "Có một người đàn ông tên Hùng Mỗ Mao, gương mặt giống hệt Lăng Tổ Thanh. Đối chiếu với tấm ảnh đen trắng năm xưa, càng nhìn càng giống.",
+   "vi": "Có một người đàn ông tên Hùng Mỗ Mao, gương mặt giống hệt Lăng Tổ Thanh. Đối chiếu với tấm ảnh đen trắng năm xưa, càng nhìn càng giống.",
+   "viWhole": true,
+   "lines": [
+    "L085",
+    "L086"
+   ],
+   "tension": 0.62,
+   "label": null,
+   "hash": "c33174795cbb",
+   "still": "stills/s_045.jpg?v=c33174795cbb",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 46,
+   "start": 371.33,
+   "end": 379.16,
+   "set": "hs_yiwu",
+   "kind": "local_action",
+   "before": "tổ chuyên án lên đường",
+   "after": "tới nhà ở Nghĩa Ô, không ai mở cửa",
+   "text": "Tổ chuyên án lập tức lên đường sang Nghĩa Ô điều tra. Nhưng người đàn ông mang tên Hùng Mỗ Mao thì không còn ở đó nữa.",
+   "vi": "Tổ chuyên án lập tức lên đường sang Nghĩa Ô điều tra. Nhưng người đàn ông mang tên Hùng Mỗ Mao thì không còn ở đó nữa.",
+   "viWhole": true,
+   "lines": [
+    "L087",
+    "L088"
+   ],
+   "tension": 0.52,
+   "label": null,
+   "hash": "814be9451034",
+   "still": "stills/s_046.jpg?v=814be9451034",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 47,
+   "start": 379.16,
+   "end": 383.33,
+   "set": "hs_farm",
+   "kind": "local_action",
+   "before": "bà Ngô trước cửa nhà trông cháu",
+   "after": "cảnh sát tìm đến",
+   "text": "Cảnh sát tìm đến bà Ngô, khi ấy đang ở Thượng Nhiêu trông cháu.",
+   "vi": "Cảnh sát tìm đến bà Ngô, khi ấy đang ở Thượng Nhiêu trông cháu.",
+   "viWhole": true,
+   "lines": [
+    "L089"
+   ],
+   "tension": 0.5,
+   "label": null,
+   "hash": "63ae3f613326",
+   "still": "stills/s_047.jpg?v=63ae3f613326",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 48,
+   "start": 383.33,
+   "end": 386.81,
+   "set": "hs_yiwu",
+   "kind": "local_action",
+   "before": "Hùng đang làm việc",
+   "after": "quay lại khi cảnh sát bước tới",
+   "text": "Hùng Mỗ Phi lúc đó đang làm việc ở Nam Xương.",
+   "vi": "Hùng Mỗ Phi lúc đó đang làm việc ở Nam Xương.",
+   "viWhole": true,
+   "lines": [
+    "L090"
+   ],
+   "tension": 0.5,
+   "label": null,
+   "hash": "b0ab045187f8",
+   "still": "stills/s_048.jpg?v=b0ab045187f8",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 49,
+   "start": 386.81,
+   "end": 393.87,
+   "set": "hs_police",
+   "kind": "local_action",
+   "before": "cảnh sát hỏi riêng hai mẹ con",
+   "after": "hai người khai không khớp nhau",
+   "text": "Đầu tháng mười một, cảnh sát hỏi riêng hai mẹ con. Hai người khai không khớp nhau. Câu chuyện bắt đầu rạn nứt.",
+   "vi": "Đầu tháng mười một, cảnh sát hỏi riêng hai mẹ con. Hai người khai không khớp nhau. Câu chuyện bắt đầu rạn nứt.",
+   "viWhole": true,
+   "lines": [
+    "L091",
+    "L092"
+   ],
+   "tension": 0.62,
+   "label": null,
+   "hash": "9d2a90032f36",
+   "still": "stills/s_049.jpg?v=9d2a90032f36",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 50,
+   "start": 393.87,
+   "end": 400.43,
+   "set": "hs_police",
+   "kind": "local_action",
+   "before": "Hùng ngẩng đầu nhìn cảnh sát",
+   "after": "đứng dậy thú nhận",
+   "text": "Rồi Hùng Mỗ Phi thốt ra câu nói làm sụp đổ tất cả. Là tôi đã giết Lăng Tổ Thanh!",
+   "vi": "Rồi Hùng Mỗ Phi thốt ra câu nói làm sụp đổ tất cả. Là tôi đã giết Lăng Tổ Thanh!",
+   "viWhole": true,
+   "lines": [
+    "L093",
+    "L094"
+   ],
+   "tension": 0.85,
+   "label": null,
+   "hash": "87890d0cc4ec",
+   "still": "stills/s_050.jpg?v=87890d0cc4ec",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 51,
+   "start": 400.43,
+   "end": 404.66,
+   "set": "hs_demo_field",
+   "kind": "local_action",
+   "before": "Hùng đi trước trên cánh đồng",
+   "after": "chỉ đúng chỗ đã chôn",
+   "text": "Anh dẫn cảnh sát đến cánh đồng ngoài Nghĩa Ô, chỉ chỗ đã chôn.",
+   "vi": "Anh dẫn cảnh sát đến cánh đồng ngoài Nghĩa Ô, chỉ chỗ đã chôn.",
+   "viWhole": true,
+   "lines": [
+    "L095"
+   ],
+   "tension": 0.68,
+   "label": null,
+   "hash": "ea488cff0211",
+   "still": "stills/s_051.jpg?v=ea488cff0211",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 52,
+   "start": 404.66,
+   "end": 412.3,
+   "set": "hs_demo_field",
+   "kind": "local_action",
+   "before": "máy xúc bắt đầu múc đất",
+   "after": "đào gần bảy mươi tiếng ngày nối đêm",
+   "text": "Từ ngày mùng chín tháng mười một, cuộc đào bới bắt đầu. Gần bảy mươi tiếng liên tục. Ngày nối đêm, không ngừng nghỉ.",
+   "vi": "Từ ngày mùng chín tháng mười một, cuộc đào bới bắt đầu. Gần bảy mươi tiếng liên tục. Ngày nối đêm, không ngừng nghỉ.",
+   "viWhole": true,
+   "lines": [
+    "L096",
+    "L097"
+   ],
+   "tension": 0.7,
+   "label": null,
+   "hash": "dcb0e00db918",
+   "still": "stills/s_052.jpg?v=dcb0e00db918",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 53,
+   "start": 412.3,
+   "end": 420.75,
+   "set": "hs_demo_field",
+   "kind": "local_action",
+   "before": "gầu nâng đá khỏi hố sâu",
+   "after": "gầu chạm bao tải, cảnh sát ra hiệu dừng",
+   "text": "Hố sâu xuống bốn, năm mét, qua bùn nhão và đá nặng hàng trăm cân. Chiều ngày mười một tháng mười một, máy xúc chạm phải bao tải.",
+   "vi": "Hố sâu xuống bốn, năm mét, qua bùn nhão và đá nặng hàng trăm cân. Chiều ngày mười một tháng mười một, máy xúc chạm phải bao tải.",
+   "viWhole": true,
+   "lines": [
+    "L098",
+    "L099"
+   ],
+   "tension": 0.74,
+   "label": null,
+   "hash": "4449de4aeb92",
+   "still": "stills/s_053.jpg?v=4449de4aeb92",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 54,
+   "start": 420.75,
+   "end": 425.14,
+   "set": "hs_demo_field",
+   "kind": "local_action",
+   "before": "hai người kéo dây bao tải",
+   "after": "bao lên miệng hố rồi mở ra",
+   "text": "Bao tải dệt bên ngoài, túi nhựa bọc bên trong. Bên trong là hài cốt.",
+   "vi": "Bao tải dệt bên ngoài, túi nhựa bọc bên trong. Bên trong là hài cốt.",
+   "viWhole": true,
+   "lines": [
+    "L100"
+   ],
+   "tension": 0.8,
+   "label": null,
+   "hash": "85d715c63d6b",
+   "still": "stills/s_054.jpg?v=85d715c63d6b",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 55,
+   "start": 425.14,
+   "end": 438.28,
+   "set": "hs_demo_board",
+   "kind": "local_action",
+   "before": "cảnh sát chỉ ảnh sau giám định",
+   "after": "hồ sơ đóng lại sau ba mươi năm",
+   "text": "Giám định pháp y xác nhận. Đó chính là Lăng Tổ Thanh. Tháng mười một năm hai nghìn hai mươi, vụ án được tuyên bố phá sau ba mươi năm. Người bị truy nã ba mươi năm, hóa ra đã chết trước đó sáu năm.",
+   "vi": "Giám định pháp y xác nhận. Đó chính là Lăng Tổ Thanh. Tháng mười một năm hai nghìn hai mươi, vụ án được tuyên bố phá sau ba mươi năm. Người bị truy nã ba mươi năm, hóa ra đã chết trước đó sáu năm.",
+   "viWhole": true,
+   "lines": [
+    "L101",
+    "L102",
+    "L103"
+   ],
+   "tension": 0.66,
+   "label": null,
+   "hash": "785ea3da639c",
+   "still": "stills/s_055.jpg?v=785ea3da639c",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 56,
+   "start": 438.28,
+   "end": 451.74,
+   "set": "hs_court",
+   "kind": "local_action",
+   "before": "Hùng đứng trước vành móng ngựa",
+   "after": "ghế trống của Lăng, phiên tòa duy nhất",
+   "text": "Hùng Mỗ Phi bị đưa ra xét xử tại thành phố Kim Hoa, tỉnh Chiết Giang. Lăng Tổ Thanh thì chưa từng bị bắt. Chưa từng đứng trước tòa. Phiên tòa duy nhất của vụ án này là dành cho người đã giết hắn.",
+   "vi": "Hùng Mỗ Phi bị đưa ra xét xử tại thành phố Kim Hoa, tỉnh Chiết Giang. Lăng Tổ Thanh thì chưa từng bị bắt. Chưa từng đứng trước tòa. Phiên tòa duy nhất của vụ án này là dành cho người đã giết hắn.",
+   "viWhole": true,
+   "lines": [
+    "L104",
+    "L105",
+    "L106"
+   ],
+   "tension": 0.62,
+   "label": null,
+   "hash": "9e7bfd208d2f",
+   "still": "stills/s_056.jpg?v=9e7bfd208d2f",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 57,
+   "start": 451.74,
+   "end": 462.54,
+   "set": "hs_court",
+   "kind": "local_action",
+   "before": "thẩm phán cầm bản án đọc",
+   "after": "Hùng cúi đầu nghe tuyên án",
+   "text": "Ngày hai mươi bốn tháng hai năm hai nghìn hai mươi hai, tòa tuyên án. Hùng Mỗ Phi mười lăm năm tù vì tội cố ý giết người. Cộng thêm bốn năm tước quyền chính trị.",
+   "vi": "Ngày hai mươi bốn tháng hai năm hai nghìn hai mươi hai, tòa tuyên án. Hùng Mỗ Phi mười lăm năm tù vì tội cố ý giết người. Cộng thêm bốn năm tước quyền chính trị.",
+   "viWhole": true,
+   "lines": [
+    "L107",
+    "L108",
+    "L109"
+   ],
+   "tension": 0.72,
+   "label": null,
+   "hash": "8d69e31d1dd2",
+   "still": "stills/s_057.jpg?v=8d69e31d1dd2",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 58,
+   "start": 462.54,
+   "end": 473.68,
+   "set": "hs_court",
+   "kind": "local_action",
+   "before": "thẩm phán đọc phần ghi nhận",
+   "after": "Hùng gật đầu trước tòa",
+   "text": "Tòa ghi nhận anh thành khẩn khai báo, tự nguyện nhận tội. Anh cũng là người dẫn cảnh sát đến chỗ chôn hài cốt. Và tòa cũng ghi nhận, người bị hại trong vụ này có lỗi.",
+   "vi": "Tòa ghi nhận anh thành khẩn khai báo, tự nguyện nhận tội. Anh cũng là người dẫn cảnh sát đến chỗ chôn hài cốt. Và tòa cũng ghi nhận, người bị hại trong vụ này có lỗi.",
+   "viWhole": true,
+   "lines": [
+    "L110",
+    "L111",
+    "L112"
+   ],
+   "tension": 0.58,
+   "label": null,
+   "hash": "a92b59678376",
+   "still": "stills/s_058.jpg?v=a92b59678376",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 59,
+   "start": 473.68,
+   "end": 477.22,
+   "set": "hs_court",
+   "kind": "local_action",
+   "before": "Hùng quay người bước ra",
+   "after": "bản án có hiệu lực",
+   "text": "Hùng Mỗ Phi không kháng cáo. Bản án có hiệu lực.",
+   "vi": "Hùng Mỗ Phi không kháng cáo. Bản án có hiệu lực.",
+   "viWhole": true,
+   "lines": [
+    "L113"
+   ],
+   "tension": 0.58,
+   "label": null,
+   "hash": "8393b2b5104a",
+   "still": "stills/s_059.jpg?v=8393b2b5104a",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 60,
+   "start": 477.22,
+   "end": 485.62,
+   "set": "hs_road",
+   "kind": "local_action",
+   "before": "chị gái dắt hai đứa trẻ đi",
+   "after": "con lớn lên không có cha bên cạnh",
+   "text": "Hai đứa con nhỏ của anh được chị gái anh nuôi dưỡng. Anh lớn lên không có mẹ bên cạnh. Giờ con anh lớn lên không có cha.",
+   "vi": "Hai đứa con nhỏ của anh được chị gái anh nuôi dưỡng. Anh lớn lên không có mẹ bên cạnh. Giờ con anh lớn lên không có cha.",
+   "viWhole": true,
+   "lines": [
+    "L114",
+    "L115"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "3ef385db2481",
+   "still": "stills/s_060.jpg?v=3ef385db2481",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 61,
+   "start": 485.62,
+   "end": 495.0,
+   "set": "hs_xihouse",
+   "kind": "local_action",
+   "before": "căn nhà Tiên Tung đóng cửa",
+   "after": "ba chiếc ghế trống, bí mật còn lại",
+   "text": "Còn ba nạn nhân ở Tiên Tung, tên đầy đủ đến nay vẫn chưa được công bố. Đêm mùng bốn tháng sáu năm ấy, chuyện gì xảy ra trong căn nhà, vẫn là bí mật.",
+   "vi": "Còn ba nạn nhân ở Tiên Tung, tên đầy đủ đến nay vẫn chưa được công bố. Đêm mùng bốn tháng sáu năm ấy, chuyện gì xảy ra trong căn nhà, vẫn là bí mật.",
+   "viWhole": true,
+   "lines": [
+    "L116",
+    "L117"
+   ],
+   "tension": 0.72,
+   "label": null,
+   "hash": "091fa1e56754",
+   "still": "stills/s_061.jpg?v=091fa1e56754",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 62,
+   "start": 495.0,
+   "end": 498.91,
+   "set": "hs_farm",
+   "kind": "local_action",
+   "before": "cậu bé sáu tuổi trước cửa nhà",
+   "after": "người lạ bước vào",
+   "text": "Ai đã giết kẻ giết người? Là cậu bé sáu tuổi năm nào.",
+   "vi": "Ai đã giết kẻ giết người? Là cậu bé sáu tuổi năm nào.",
+   "viWhole": true,
+   "lines": [
+    "L118"
+   ],
+   "tension": 0.7,
+   "label": null,
+   "hash": "ccb466b67d1a",
+   "still": "stills/s_062.jpg?v=ccb466b67d1a",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 63,
+   "start": 498.91,
+   "end": 503.95,
+   "set": "hs_hukou",
+   "kind": "local_action",
+   "before": "tấm ảnh nhỏ cạnh sổ hộ khẩu",
+   "after": "cánh đồng sâu bốn năm mét",
+   "text": "Một tấm ảnh nhỏ. Một cái tên mượn của người khác. Một cánh đồng sâu bốn, năm mét.",
+   "vi": "Một tấm ảnh nhỏ. Một cái tên mượn của người khác. Một cánh đồng sâu bốn, năm mét.",
+   "viWhole": true,
+   "lines": [
+    "L119"
+   ],
+   "tension": 0.62,
+   "label": null,
+   "hash": "cc65657e9243",
+   "still": "stills/s_063.jpg?v=cc65657e9243",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 64,
+   "start": 503.95,
+   "end": 508.59,
+   "set": "hs_demo_field",
+   "kind": "local_action",
+   "before": "xẻng cắm trên cánh đồng",
+   "after": "vụ án kết thúc bằng một cái xẻng",
+   "text": "Có vụ án kết thúc bằng một phiên tòa. Vụ này kết thúc bằng một cái xẻng.",
+   "vi": "Có vụ án kết thúc bằng một phiên tòa. Vụ này kết thúc bằng một cái xẻng.",
+   "viWhole": true,
+   "lines": [
+    "L120"
+   ],
+   "tension": 0.66,
+   "label": null,
+   "hash": "993f42b6ecf7",
+   "still": "stills/s_064.jpg?v=993f42b6ecf7",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 65,
+   "start": 508.59,
+   "end": 512.65,
+   "set": "hs_court",
+   "kind": "local_action",
+   "before": "Hùng đứng một mình trong phòng xử",
+   "after": "nhìn thẳng, câu hỏi cho khán giả",
+   "text": "Theo bạn, mười lăm năm tù cho Hùng Mỗ Phi là nặng, hay là nhẹ?",
+   "vi": "Theo bạn, mười lăm năm tù cho Hùng Mỗ Phi là nặng, hay là nhẹ?",
+   "viWhole": true,
+   "lines": [
+    "L121"
+   ],
+   "tension": 0.62,
+   "label": null,
+   "hash": "7091071ec616",
+   "still": "stills/s_065.jpg?v=7091071ec616",
+   "clip": null,
+   "state": "changed"
+  },
+  {
+   "n": 66,
+   "start": 512.65,
+   "end": 516.8,
+   "set": "hs_demo_field",
+   "kind": "local_action",
+   "before": "cánh đồng yên tĩnh",
+   "after": "mời để lại bình luận",
+   "text": "Bạn nghĩ sao? Để lại bình luận nhé.",
+   "vi": "Bạn nghĩ sao? Để lại bình luận nhé.",
+   "viWhole": true,
+   "lines": [
+    "L122"
+   ],
+   "tension": 0.5,
+   "label": null,
+   "hash": "1633bed715d1",
+   "still": "stills/s_066.jpg?v=1633bed715d1",
+   "clip": null,
+   "state": "changed"
+  }
+ ],
+ "warnings": [],
+ "log": [
+  {
+   "t": "2026-12-26T10:25:31+0000",
+   "msg": "Bắt đầu lượt 1."
+  },
+  {
+   "t": "2026-12-26T10:25:31+0000",
+   "msg": "Chụp ảnh xem trước cho 66 shot…"
+  },
+  {
+   "t": "2026-12-26T10:26:54+0000",
+   "msg": "Render 66/66 shot (các shot còn lại giữ nguyên)."
+  },
+  {
+   "t": "2026-12-26T10:34:20+0000",
+   "msg": "Bắt đầu lượt 2."
+  },
+  {
+   "t": "2026-12-26T10:34:20+0000",
+   "msg": "Tạo giọng đọc…"
+  },
+  {
+   "t": "2026-12-26T10:37:24+0000",
+   "msg": "Chụp ảnh xem trước cho 66 shot…"
+  },
+  {
+   "t": "2026-12-26T10:39:03+0000",
+   "msg": "Render 66/66 shot (các shot còn lại giữ nguyên)."
+  },
+  {
+   "t": "2026-12-26T10:52:55+0000",
+   "msg": "Bắt đầu lượt 3."
+  },
+  {
+   "t": "2026-12-26T10:52:55+0000",
+   "msg": "Chụp ảnh xem trước cho 66 shot…"
+  },
+  {
+   "t": "2026-12-26T11:04:08+0000",
+   "msg": "Bắt đầu lượt 4."
+  },
+  {
+   "t": "2026-12-26T11:04:09+0000",
+   "msg": "Chụp ảnh xem trước cho 66 shot…"
+  },
+  {
+   "t": "2026-12-26T11:05:51+0000",
+   "msg": "Render 66/66 shot (các shot còn lại giữ nguyên)."
+  }
+ ],
+ "voice": "vieneu-thien-minh",
+ "lufs": null,
+ "balance": null,
+ "preview": null,
+ "thumb": null,
+ "outfile": null,
+ "version": 4,
+ "mode": "horror",
+ "lines": [
+  {
+   "id": "L001",
+   "text": "Tháng mười một năm hai nghìn hai mươi. Ngoài thành phố Nghĩa Ô, cảnh sát đào một cái hố suốt bảy mươi tiếng đồng hồ.",
+   "vi": "Tháng mười một năm hai nghìn hai mươi. Ngoài thành phố Nghĩa Ô, cảnh sát đào một cái hố suốt bảy mươi tiếng đồng hồ.",
+   "start": 0.25,
+   "end": 5.65
+  },
+  {
+   "id": "L002",
+   "text": "Ba ngày, ba đêm. Đèn pha chiếu sáng cả cánh đồng. Máy xúc cứ gầu này nối gầu kia.",
+   "vi": "Ba ngày, ba đêm. Đèn pha chiếu sáng cả cánh đồng. Máy xúc cứ gầu này nối gầu kia.",
+   "start": 6.7,
+   "end": 11.23
+  },
+  {
+   "id": "L003",
+   "text": "Hố sâu bốn, năm mét rồi mà vẫn chưa thấy gì. Cho đến khi gầu máy chạm phải một thứ không phải đất đá.",
+   "vi": "Hố sâu bốn, năm mét rồi mà vẫn chưa thấy gì. Cho đến khi gầu máy chạm phải một thứ không phải đất đá.",
+   "start": 12.29,
+   "end": 17.74
+  },
+  {
+   "id": "L004",
+   "text": "Một bao tải. Bên ngoài còn bọc thêm một lớp ni lông.",
+   "vi": "Một bao tải. Bên ngoài còn bọc thêm một lớp ni lông.",
+   "start": 18.79,
+   "end": 21.3
+  },
+  {
+   "id": "L005",
+   "text": "Người ta kéo bao tải lên khỏi hố. Mở ra. Bên trong là hài cốt người.",
+   "vi": "Người ta kéo bao tải lên khỏi hố. Mở ra. Bên trong là hài cốt người.",
+   "start": 22.35,
+   "end": 25.83
+  },
+  {
+   "id": "L006",
+   "text": "Giám định xong, cảnh sát biết ngay đó là ai. Lăng Tổ Thanh.",
+   "vi": "Giám định xong, cảnh sát biết ngay đó là ai. Lăng Tổ Thanh.",
+   "start": 26.88,
+   "end": 30.13
+  },
+  {
+   "id": "L007",
+   "text": "Ba mươi năm trước, hắn giết vợ cũ, giết luôn cha mẹ vợ. Ba mạng người. Rồi hắn biến mất.",
+   "vi": "Ba mươi năm trước, hắn giết vợ cũ, giết luôn cha mẹ vợ. Ba mạng người. Rồi hắn biến mất.",
+   "start": 31.18,
+   "end": 35.89
+  },
+  {
+   "id": "L008",
+   "text": "Cảnh sát truy nã hắn suốt ba mươi năm. Trong hồ sơ chỉ có một tấm ảnh đen trắng, bé bằng đốt ngón tay.",
+   "vi": "Cảnh sát truy nã hắn suốt ba mươi năm. Trong hồ sơ chỉ có một tấm ảnh đen trắng, bé bằng đốt ngón tay.",
+   "start": 36.94,
+   "end": 42.37
+  },
+  {
+   "id": "L009",
+   "text": "Ba mươi năm ấy, hắn không trốn trong rừng sâu. Hắn sống giữa phố xá đông người, mang tên của một người đàn ông khác.",
+   "vi": "Ba mươi năm ấy, hắn không trốn trong rừng sâu. Hắn sống giữa phố xá đông người, mang tên của một người đàn ông khác.",
+   "start": 43.42,
+   "end": 49.13
+  },
+  {
+   "id": "L010",
+   "text": "Vậy mà khi cảnh sát tìm thấy hắn, hắn đã chết từ sáu năm trước. Chết rồi, còn bị chôn giấu dưới cánh đồng này.",
+   "vi": "Vậy mà khi cảnh sát tìm thấy hắn, hắn đã chết từ sáu năm trước. Chết rồi, còn bị chôn giấu dưới cánh đồng này.",
+   "start": 50.18,
+   "end": 56.52
+  },
+  {
+   "id": "L011",
+   "text": "Kẻ giết người đã bị giết. Vậy ai là người giết hắn?",
+   "vi": "Kẻ giết người đã bị giết. Vậy ai là người giết hắn?",
+   "start": 57.57,
+   "end": 60.25
+  },
+  {
+   "id": "L012",
+   "text": "Muốn hiểu chuyện gì đã xảy ra, phải quay lại ba mươi năm trước.",
+   "vi": "Muốn hiểu chuyện gì đã xảy ra, phải quay lại ba mươi năm trước.",
+   "start": 61.3,
+   "end": 64.3
+  },
+  {
+   "id": "L013",
+   "text": "Huyện Hàm Sơn, tỉnh An Huy. Một vùng quê yên tĩnh, bên cạnh hồ Sào rộng lớn.",
+   "vi": "Huyện Hàm Sơn, tỉnh An Huy. Một vùng quê yên tĩnh, bên cạnh hồ Sào rộng lớn.",
+   "start": 65.34,
+   "end": 69.37
+  },
+  {
+   "id": "L014",
+   "text": "Ở thị trấn Tiên Tung, có một gia đình ba người sống chung một mái nhà.",
+   "vi": "Ở thị trấn Tiên Tung, có một gia đình ba người sống chung một mái nhà.",
+   "start": 71.02,
+   "end": 74.39
+  },
+  {
+   "id": "L015",
+   "text": "Người con gái trong nhà từng là vợ của Lăng Tổ Thanh. Hai người đã ly hôn.",
+   "vi": "Người con gái trong nhà từng là vợ của Lăng Tổ Thanh. Hai người đã ly hôn.",
+   "start": 75.44,
+   "end": 79.27
+  },
+  {
+   "id": "L016",
+   "text": "Sau ly hôn, cô về sống cùng cha mẹ trong căn nhà ấy.",
+   "vi": "Sau ly hôn, cô về sống cùng cha mẹ trong căn nhà ấy.",
+   "start": 80.32,
+   "end": 83.35
+  },
+  {
+   "id": "L017",
+   "text": "Lăng Tổ Thanh khi ấy khoảng hai mươi bốn tuổi. Hắn làm nghề thợ mộc.",
+   "vi": "Lăng Tổ Thanh khi ấy khoảng hai mươi bốn tuổi. Hắn làm nghề thợ mộc.",
+   "start": 84.4,
+   "end": 87.54
+  },
+  {
+   "id": "L018",
+   "text": "Hôn nhân tan vỡ vì sao, hồ sơ không ghi rõ. Không ai nói được chắc chắn.",
+   "vi": "Hôn nhân tan vỡ vì sao, hồ sơ không ghi rõ. Không ai nói được chắc chắn.",
+   "start": 88.59,
+   "end": 92.46
+  },
+  {
+   "id": "L019",
+   "text": "Rạng sáng mùng bốn tháng sáu năm một nghìn chín trăm chín mươi, công an nhận được tin báo.",
+   "vi": "Rạng sáng mùng bốn tháng sáu năm một nghìn chín trăm chín mươi, công an nhận được tin báo.",
+   "start": 93.51,
+   "end": 97.64
+  },
+  {
+   "id": "L020",
+   "text": "Vợ cũ của Lăng và cha mẹ cô đã bị giết ngay trong nhà mình.",
+   "vi": "Vợ cũ của Lăng và cha mẹ cô đã bị giết ngay trong nhà mình.",
+   "start": 98.69,
+   "end": 101.81
+  },
+  {
+   "id": "L021",
+   "text": "Ba mạng người. Trong một đêm.",
+   "vi": "Ba mạng người. Trong một đêm.",
+   "start": 102.86,
+   "end": 104.26
+  },
+  {
+   "id": "L022",
+   "text": "Chuyện xảy ra lúc mấy giờ, bằng cách nào, hồ sơ công khai đến nay vẫn không nói.",
+   "vi": "Chuyện xảy ra lúc mấy giờ, bằng cách nào, hồ sơ công khai đến nay vẫn không nói.",
+   "start": 105.31,
+   "end": 109.25
+  },
+  {
+   "id": "L023",
+   "text": "Cảnh sát quay sang khám nhà của chính Lăng Tổ Thanh.",
+   "vi": "Cảnh sát quay sang khám nhà của chính Lăng Tổ Thanh.",
+   "start": 110.3,
+   "end": 112.86
+  },
+  {
+   "id": "L024",
+   "text": "Trong nhà hắn, họ tìm thấy nhiều vật chứng dính máu.",
+   "vi": "Trong nhà hắn, họ tìm thấy nhiều vật chứng dính máu.",
+   "start": 113.91,
+   "end": 116.35
+  },
+  {
+   "id": "L025",
+   "text": "Dấu vết để lại cũng chỉ về một người. Người chồng cũ.",
+   "vi": "Dấu vết để lại cũng chỉ về một người. Người chồng cũ.",
+   "start": 117.4,
+   "end": 120.11
+  },
+  {
+   "id": "L026",
+   "text": "Nhưng khi cảnh sát tìm đến, Lăng Tổ Thanh đã biến mất.",
+   "vi": "Nhưng khi cảnh sát tìm đến, Lăng Tổ Thanh đã biến mất.",
+   "start": 121.16,
+   "end": 123.7
+  },
+  {
+   "id": "L027",
+   "text": "Không ai biết hắn đi đâu. Không ai biết hắn trốn ở đâu.",
+   "vi": "Không ai biết hắn đi đâu. Không ai biết hắn trốn ở đâu.",
+   "start": 124.75,
+   "end": 127.75
+  },
+  {
+   "id": "L028",
+   "text": "Vụ án từ đó mang một cái tên rất lạ. Chỉ là một ngày tháng.",
+   "vi": "Vụ án từ đó mang một cái tên rất lạ. Chỉ là một ngày tháng.",
+   "start": 128.8,
+   "end": 132.03
+  },
+  {
+   "id": "L029",
+   "text": "Một chín chín mươi chấm sáu chấm bốn.",
+   "vi": "Một chín chín mươi chấm sáu chấm bốn.",
+   "start": 133.08,
+   "end": 135.01
+  },
+  {
+   "id": "L030",
+   "text": "Công an Hàm Sơn truy nã hắn. Năm này qua năm khác, hồ sơ vẫn không đóng.",
+   "vi": "Công an Hàm Sơn truy nã hắn. Năm này qua năm khác, hồ sơ vẫn không đóng.",
+   "start": 136.06,
+   "end": 140.1
+  },
+  {
+   "id": "L031",
+   "text": "Cán bộ Hoàng Chính sau này nói, họ chưa từng từ bỏ vụ án này.",
+   "vi": "Cán bộ Hoàng Chính sau này nói, họ chưa từng từ bỏ vụ án này.",
+   "start": 141.15,
+   "end": 144.32
+  },
+  {
+   "id": "L032",
+   "text": "Chỉ một tấm ảnh đen trắng duy nhất của Lăng Tổ Thanh.",
+   "vi": "Chỉ một tấm ảnh đen trắng duy nhất của Lăng Tổ Thanh.",
+   "start": 145.38,
+   "end": 147.94
+  },
+  {
+   "id": "L033",
+   "text": "Một gương mặt trẻ. Một cái tên. Chỉ vậy thôi.",
+   "vi": "Một gương mặt trẻ. Một cái tên. Chỉ vậy thôi.",
+   "start": 148.99,
+   "end": 151.37
+  },
+  {
+   "id": "L034",
+   "text": "Trong lúc cảnh sát cầm tấm ảnh đi tìm khắp nơi, Lăng đang ở đâu?",
+   "vi": "Trong lúc cảnh sát cầm tấm ảnh đi tìm khắp nơi, Lăng đang ở đâu?",
+   "start": 152.42,
+   "end": 155.7
+  },
+  {
+   "id": "L035",
+   "text": "Câu trả lời nằm ở một gia đình khác. Cách đó rất xa.",
+   "vi": "Câu trả lời nằm ở một gia đình khác. Cách đó rất xa.",
+   "start": 156.75,
+   "end": 159.72
+  },
+  {
+   "id": "L036",
+   "text": "Cuối năm một nghìn chín trăm chín mươi, ở Thượng Nhiêu, tỉnh Giang Tây.",
+   "vi": "Cuối năm một nghìn chín trăm chín mươi, ở Thượng Nhiêu, tỉnh Giang Tây.",
+   "start": 160.78,
+   "end": 163.93
+  },
+  {
+   "id": "L037",
+   "text": "Một người ăn xin xuất hiện trước cửa nhà họ Hùng. Hắn tự xưng là Tiểu Lý.",
+   "vi": "Một người ăn xin xuất hiện trước cửa nhà họ Hùng. Hắn tự xưng là Tiểu Lý.",
+   "start": 165.57,
+   "end": 169.63
+  },
+  {
+   "id": "L038",
+   "text": "Nhà họ Hùng cho hắn vào làm thuê, cho hắn chỗ ăn, chỗ ngủ.",
+   "vi": "Nhà họ Hùng cho hắn vào làm thuê, cho hắn chỗ ăn, chỗ ngủ.",
+   "start": 170.69,
+   "end": 173.67
+  },
+  {
+   "id": "L039",
+   "text": "Nhà ấy có hai đứa trẻ. Chị gái tám tuổi, em trai mới sáu tuổi.",
+   "vi": "Nhà ấy có hai đứa trẻ. Chị gái tám tuổi, em trai mới sáu tuổi.",
+   "start": 174.72,
+   "end": 178.4
+  },
+  {
+   "id": "L040",
+   "text": "Cậu em trai tên là Hùng Mỗ Phi. Năm ấy cậu mới sáu tuổi.",
+   "vi": "Cậu em trai tên là Hùng Mỗ Phi. Năm ấy cậu mới sáu tuổi.",
+   "start": 179.45,
+   "end": 182.57
+  },
+  {
+   "id": "L041",
+   "text": "Không ai trong nhà biết Tiểu Lý thật ra là ai.",
+   "vi": "Không ai trong nhà biết Tiểu Lý thật ra là ai.",
+   "start": 183.62,
+   "end": 185.79
+  },
+  {
+   "id": "L042",
+   "text": "Cũng không ai biết hắn vừa trốn khỏi một vụ giết ba mạng người.",
+   "vi": "Cũng không ai biết hắn vừa trốn khỏi một vụ giết ba mạng người.",
+   "start": 186.84,
+   "end": 189.81
+  },
+  {
+   "id": "L043",
+   "text": "Không lâu sau, hắn đưa bà Ngô, mẹ của hai đứa trẻ, rời khỏi nhà.",
+   "vi": "Không lâu sau, hắn đưa bà Ngô, mẹ của hai đứa trẻ, rời khỏi nhà.",
+   "start": 190.86,
+   "end": 194.45
+  },
+  {
+   "id": "L044",
+   "text": "Hai người đến Nghĩa Ô, tỉnh Chiết Giang, để làm việc.",
+   "vi": "Hai người đến Nghĩa Ô, tỉnh Chiết Giang, để làm việc.",
+   "start": 195.5,
+   "end": 197.91
+  },
+  {
+   "id": "L045",
+   "text": "Hai chị em bị bỏ lại phía sau. Không mẹ, cũng không cha bên cạnh.",
+   "vi": "Hai chị em bị bỏ lại phía sau. Không mẹ, cũng không cha bên cạnh.",
+   "start": 198.96,
+   "end": 202.23
+  },
+  {
+   "id": "L046",
+   "text": "Theo lời luật sư sau này, hai chị em ăn cơm trăm nhà, lớn lên nhờ hàng xóm.",
+   "vi": "Theo lời luật sư sau này, hai chị em ăn cơm trăm nhà, lớn lên nhờ hàng xóm.",
+   "start": 203.28,
+   "end": 207.01
+  },
+  {
+   "id": "L047",
+   "text": "Còn ở Nghĩa Ô, Lăng Tổ Thanh bắt đầu một cuộc đời khác.",
+   "vi": "Còn ở Nghĩa Ô, Lăng Tổ Thanh bắt đầu một cuộc đời khác.",
+   "start": 208.06,
+   "end": 210.98
+  },
+  {
+   "id": "L048",
+   "text": "Hắn lấy tên của chồng bà Ngô. Hùng Mỗ Mao.",
+   "vi": "Hắn lấy tên của chồng bà Ngô. Hùng Mỗ Mao.",
+   "start": 212.03,
+   "end": 214.35
+  },
+  {
+   "id": "L049",
+   "text": "Hắn là Hùng Mỗ Mao. Một người đàn ông có vợ, có gia đình hẳn hoi.",
+   "vi": "Hắn là Hùng Mỗ Mao. Một người đàn ông có vợ, có gia đình hẳn hoi.",
+   "start": 215.4,
+   "end": 218.99
+  },
+  {
+   "id": "L050",
+   "text": "Hộ khẩu ghi đủ cả nhà. Vợ, con trai, con dâu, rồi đến cháu.",
+   "vi": "Hộ khẩu ghi đủ cả nhà. Vợ, con trai, con dâu, rồi đến cháu.",
+   "start": 220.04,
+   "end": 223.45
+  },
+  {
+   "id": "L051",
+   "text": "Không ai đối chiếu gương mặt hắn với tấm ảnh ở Hàm Sơn.",
+   "vi": "Không ai đối chiếu gương mặt hắn với tấm ảnh ở Hàm Sơn.",
+   "start": 224.5,
+   "end": 227.28
+  },
+  {
+   "id": "L052",
+   "text": "Một năm, năm năm, rồi hơn hai mươi năm trôi qua như thế.",
+   "vi": "Một năm, năm năm, rồi hơn hai mươi năm trôi qua như thế.",
+   "start": 228.33,
+   "end": 231.23
+  },
+  {
+   "id": "L053",
+   "text": "Hắn sống giữa phố xá đông người. Đi làm, về nhà, như bao người khác.",
+   "vi": "Hắn sống giữa phố xá đông người. Đi làm, về nhà, như bao người khác.",
+   "start": 232.28,
+   "end": 235.69
+  },
+  {
+   "id": "L054",
+   "text": "Nhưng trong nhà, theo lời khai của Hùng Mỗ Phi, Lăng luôn giữ một lời đe dọa.",
+   "vi": "Nhưng trong nhà, theo lời khai của Hùng Mỗ Phi, Lăng luôn giữ một lời đe dọa.",
+   "start": 236.74,
+   "end": 240.4
+  },
+  {
+   "id": "L055",
+   "text": "Hắn nói: tao đã giết vợ cũ và cả nhà vợ ở quê.",
+   "vi": "Hắn nói: tao đã giết vợ cũ và cả nhà vợ ở quê.",
+   "start": 241.45,
+   "end": 244.24
+  },
+  {
+   "id": "L056",
+   "text": "Mày dám chống lại tao, tao giết cả nhà mày.",
+   "vi": "Mày dám chống lại tao, tao giết cả nhà mày.",
+   "start": 245.29,
+   "end": 247.61
+  },
+  {
+   "id": "L057",
+   "text": "Đó là lời Hùng khai với cảnh sát nhiều năm sau, không phải băng ghi âm.",
+   "vi": "Đó là lời Hùng khai với cảnh sát nhiều năm sau, không phải băng ghi âm.",
+   "start": 248.66,
+   "end": 252.16
+  },
+  {
+   "id": "L058",
+   "text": "Cậu bé sáu tuổi năm nào lớn lên dưới cái bóng của câu nói ấy.",
+   "vi": "Cậu bé sáu tuổi năm nào lớn lên dưới cái bóng của câu nói ấy.",
+   "start": 253.21,
+   "end": 256.37
+  },
+  {
+   "id": "L059",
+   "text": "Đầu những năm hai nghìn mười, Hùng Mỗ Phi đã trưởng thành.",
+   "vi": "Đầu những năm hai nghìn mười, Hùng Mỗ Phi đã trưởng thành.",
+   "start": 257.42,
+   "end": 260.11
+  },
+  {
+   "id": "L060",
+   "text": "Anh ra Nghĩa Ô làm việc, gặp lại mẹ sau nhiều năm xa cách.",
+   "vi": "Anh ra Nghĩa Ô làm việc, gặp lại mẹ sau nhiều năm xa cách.",
+   "start": 261.75,
+   "end": 264.63
+  },
+  {
+   "id": "L061",
+   "text": "Vợ anh mang thai, rồi sinh con. Cả nhà dọn về sống chung một mái.",
+   "vi": "Vợ anh mang thai, rồi sinh con. Cả nhà dọn về sống chung một mái.",
+   "start": 265.68,
+   "end": 269.38
+  },
+  {
+   "id": "L062",
+   "text": "Dưới mái nhà ấy có bà Ngô, có vợ chồng Hùng, và có cả Lăng.",
+   "vi": "Dưới mái nhà ấy có bà Ngô, có vợ chồng Hùng, và có cả Lăng.",
+   "start": 270.43,
+   "end": 273.84
+  },
+  {
+   "id": "L063",
+   "text": "Rồi năm hai nghìn mười bốn, vợ Hùng bỏ nhà đi.",
+   "vi": "Rồi năm hai nghìn mười bốn, vợ Hùng bỏ nhà đi.",
+   "start": 274.89,
+   "end": 277.33
+  },
+  {
+   "id": "L064",
+   "text": "Cô về quê ở Quý Châu. Hùng vội vã đi theo tìm vợ.",
+   "vi": "Cô về quê ở Quý Châu. Hùng vội vã đi theo tìm vợ.",
+   "start": 278.38,
+   "end": 281.2
+  },
+  {
+   "id": "L065",
+   "text": "Ở đó, cha mẹ vợ nói cho anh nghe lý do cô bỏ đi.",
+   "vi": "Ở đó, cha mẹ vợ nói cho anh nghe lý do cô bỏ đi.",
+   "start": 282.25,
+   "end": 284.99
+  },
+  {
+   "id": "L066",
+   "text": "Theo lời Hùng khai, vợ anh nói mình bị Lăng hiếp dâm.",
+   "vi": "Theo lời Hùng khai, vợ anh nói mình bị Lăng hiếp dâm.",
+   "start": 286.04,
+   "end": 288.9
+  },
+  {
+   "id": "L067",
+   "text": "Nhưng bản án sau này chỉ ghi nhẹ hơn nhiều.",
+   "vi": "Nhưng bản án sau này chỉ ghi nhẹ hơn nhiều.",
+   "start": 289.95,
+   "end": 292.16
+  },
+  {
+   "id": "L068",
+   "text": "Bản án chỉ nói vợ anh bỏ đi vì bị Lăng khi dễ.",
+   "vi": "Bản án chỉ nói vợ anh bỏ đi vì bị Lăng khi dễ.",
+   "start": 293.21,
+   "end": 295.92
+  },
+  {
+   "id": "L069",
+   "text": "Hai cách ghi khác nhau. Sự thật đầy đủ thì chưa từng được công bố.",
+   "vi": "Hai cách ghi khác nhau. Sự thật đầy đủ thì chưa từng được công bố.",
+   "start": 296.96,
+   "end": 300.27
+  },
+  {
+   "id": "L070",
+   "text": "Hùng quay về Nghĩa Ô. Mọi thứ từ đó không còn như cũ.",
+   "vi": "Hùng quay về Nghĩa Ô. Mọi thứ từ đó không còn như cũ.",
+   "start": 301.32,
+   "end": 304.38
+  },
+  {
+   "id": "L071",
+   "text": "Đêm hôm ấy xảy ra chuyện gì, hai nguồn chính thức cũng kể khác nhau.",
+   "vi": "Đêm hôm ấy xảy ra chuyện gì, hai nguồn chính thức cũng kể khác nhau.",
+   "start": 305.43,
+   "end": 308.88
+  },
+  {
+   "id": "L072",
+   "text": "Bản án nói hai người cãi nhau vì chuyện của vợ Hùng.",
+   "vi": "Bản án nói hai người cãi nhau vì chuyện của vợ Hùng.",
+   "start": 309.93,
+   "end": 312.61
+  },
+  {
+   "id": "L073",
+   "text": "Thông báo của công an lại nói Lăng đánh con trai của Hùng trong bữa ăn.",
+   "vi": "Thông báo của công an lại nói Lăng đánh con trai của Hùng trong bữa ăn.",
+   "start": 313.66,
+   "end": 317.08
+  },
+  {
+   "id": "L074",
+   "text": "Ngay cả ngày tháng cũng không thống nhất với nhau.",
+   "vi": "Ngay cả ngày tháng cũng không thống nhất với nhau.",
+   "start": 318.13,
+   "end": 320.18
+  },
+  {
+   "id": "L075",
+   "text": "Bản án ghi đầu tháng một năm hai nghìn mười bốn.",
+   "vi": "Bản án ghi đầu tháng một năm hai nghìn mười bốn.",
+   "start": 321.23,
+   "end": 323.44
+  },
+  {
+   "id": "L076",
+   "text": "Thông báo của công an lại ghi cuối năm hai nghìn mười bốn.",
+   "vi": "Thông báo của công an lại ghi cuối năm hai nghìn mười bốn.",
+   "start": 324.49,
+   "end": 327.25
+  },
+  {
+   "id": "L077",
+   "text": "Một đêm, khi Lăng Tổ Thanh đang ngủ, Hùng Mỗ Phi ra tay.",
+   "vi": "Một đêm, khi Lăng Tổ Thanh đang ngủ, Hùng Mỗ Phi ra tay.",
+   "start": 328.3,
+   "end": 331.3
+  },
+  {
+   "id": "L078",
+   "text": "Anh dùng búa giết chết người đàn ông đã ám ảnh cả đời mình.",
+   "vi": "Anh dùng búa giết chết người đàn ông đã ám ảnh cả đời mình.",
+   "start": 332.35,
+   "end": 335.48
+  },
+  {
+   "id": "L079",
+   "text": "Sau đó, anh phân xác, rồi đem chôn ở vùng núi hoang ngoài Nghĩa Ô.",
+   "vi": "Sau đó, anh phân xác, rồi đem chôn ở vùng núi hoang ngoài Nghĩa Ô.",
+   "start": 336.53,
+   "end": 340.0
+  },
+  {
+   "id": "L080",
+   "text": "Anh không nói với ai. Không với mẹ. Không với vợ.",
+   "vi": "Anh không nói với ai. Không với mẹ. Không với vợ.",
+   "start": 341.05,
+   "end": 343.42
+  },
+  {
+   "id": "L081",
+   "text": "Sáu năm trôi qua. Không ai biết Lăng Tổ Thanh đang ở đâu.",
+   "vi": "Sáu năm trôi qua. Không ai biết Lăng Tổ Thanh đang ở đâu.",
+   "start": 344.47,
+   "end": 347.41
+  },
+  {
+   "id": "L082",
+   "text": "Ở Hàm Sơn, cảnh sát vẫn cầm tấm ảnh nhỏ đi tìm một người đã chết.",
+   "vi": "Ở Hàm Sơn, cảnh sát vẫn cầm tấm ảnh nhỏ đi tìm một người đã chết.",
+   "start": 348.46,
+   "end": 352.19
+  },
+  {
+   "id": "L083",
+   "text": "Năm hai nghìn hai mươi, công an Hàm Sơn rà soát lại các vụ án tồn đọng.",
+   "vi": "Năm hai nghìn hai mươi, công an Hàm Sơn rà soát lại các vụ án tồn đọng.",
+   "start": 353.24,
+   "end": 356.98
+  },
+  {
+   "id": "L084",
+   "text": "Giữa tháng mười năm ấy, họ phát hiện một điều rất lạ ở Nghĩa Ô.",
+   "vi": "Giữa tháng mười năm ấy, họ phát hiện một điều rất lạ ở Nghĩa Ô.",
+   "start": 358.62,
+   "end": 361.77
+  },
+  {
+   "id": "L085",
+   "text": "Có một người đàn ông tên Hùng Mỗ Mao, gương mặt giống hệt Lăng Tổ Thanh.",
+   "vi": "Có một người đàn ông tên Hùng Mỗ Mao, gương mặt giống hệt Lăng Tổ Thanh.",
+   "start": 362.82,
+   "end": 366.35
+  },
+  {
+   "id": "L086",
+   "text": "Đối chiếu với tấm ảnh đen trắng năm xưa, càng nhìn càng giống.",
+   "vi": "Đối chiếu với tấm ảnh đen trắng năm xưa, càng nhìn càng giống.",
+   "start": 367.4,
+   "end": 370.43
+  },
+  {
+   "id": "L087",
+   "text": "Tổ chuyên án lập tức lên đường sang Nghĩa Ô điều tra.",
+   "vi": "Tổ chuyên án lập tức lên đường sang Nghĩa Ô điều tra.",
+   "start": 371.48,
+   "end": 374.15
+  },
+  {
+   "id": "L088",
+   "text": "Nhưng người đàn ông mang tên Hùng Mỗ Mao thì không còn ở đó nữa.",
+   "vi": "Nhưng người đàn ông mang tên Hùng Mỗ Mao thì không còn ở đó nữa.",
+   "start": 375.2,
+   "end": 378.26
+  },
+  {
+   "id": "L089",
+   "text": "Cảnh sát tìm đến bà Ngô, khi ấy đang ở Thượng Nhiêu trông cháu.",
+   "vi": "Cảnh sát tìm đến bà Ngô, khi ấy đang ở Thượng Nhiêu trông cháu.",
+   "start": 379.31,
+   "end": 382.43
+  },
+  {
+   "id": "L090",
+   "text": "Hùng Mỗ Phi lúc đó đang làm việc ở Nam Xương.",
+   "vi": "Hùng Mỗ Phi lúc đó đang làm việc ở Nam Xương.",
+   "start": 383.48,
+   "end": 385.91
+  },
+  {
+   "id": "L091",
+   "text": "Đầu tháng mười một, cảnh sát hỏi riêng hai mẹ con.",
+   "vi": "Đầu tháng mười một, cảnh sát hỏi riêng hai mẹ con.",
+   "start": 386.96,
+   "end": 389.27
+  },
+  {
+   "id": "L092",
+   "text": "Hai người khai không khớp nhau. Câu chuyện bắt đầu rạn nứt.",
+   "vi": "Hai người khai không khớp nhau. Câu chuyện bắt đầu rạn nứt.",
+   "start": 390.32,
+   "end": 392.97
+  },
+  {
+   "id": "L093",
+   "text": "Rồi Hùng Mỗ Phi thốt ra câu nói làm sụp đổ tất cả.",
+   "vi": "Rồi Hùng Mỗ Phi thốt ra câu nói làm sụp đổ tất cả.",
+   "start": 394.02,
+   "end": 396.75
+  },
+  {
+   "id": "L094",
+   "text": "Là tôi đã giết Lăng Tổ Thanh!",
+   "vi": "Là tôi đã giết Lăng Tổ Thanh!",
+   "start": 397.81,
+   "end": 399.52
+  },
+  {
+   "id": "L095",
+   "text": "Anh dẫn cảnh sát đến cánh đồng ngoài Nghĩa Ô, chỉ chỗ đã chôn.",
+   "vi": "Anh dẫn cảnh sát đến cánh đồng ngoài Nghĩa Ô, chỉ chỗ đã chôn.",
+   "start": 400.57,
+   "end": 403.76
+  },
+  {
+   "id": "L096",
+   "text": "Từ ngày mùng chín tháng mười một, cuộc đào bới bắt đầu.",
+   "vi": "Từ ngày mùng chín tháng mười một, cuộc đào bới bắt đầu.",
+   "start": 404.81,
+   "end": 407.42
+  },
+  {
+   "id": "L097",
+   "text": "Gần bảy mươi tiếng liên tục. Ngày nối đêm, không ngừng nghỉ.",
+   "vi": "Gần bảy mươi tiếng liên tục. Ngày nối đêm, không ngừng nghỉ.",
+   "start": 408.47,
+   "end": 411.39
+  },
+  {
+   "id": "L098",
+   "text": "Hố sâu xuống bốn, năm mét, qua bùn nhão và đá nặng hàng trăm cân.",
+   "vi": "Hố sâu xuống bốn, năm mét, qua bùn nhão và đá nặng hàng trăm cân.",
+   "start": 412.44,
+   "end": 416.11
+  },
+  {
+   "id": "L099",
+   "text": "Chiều ngày mười một tháng mười một, máy xúc chạm phải bao tải.",
+   "vi": "Chiều ngày mười một tháng mười một, máy xúc chạm phải bao tải.",
+   "start": 417.16,
+   "end": 419.85
+  },
+  {
+   "id": "L100",
+   "text": "Bao tải dệt bên ngoài, túi nhựa bọc bên trong. Bên trong là hài cốt.",
+   "vi": "Bao tải dệt bên ngoài, túi nhựa bọc bên trong. Bên trong là hài cốt.",
+   "start": 420.89,
+   "end": 424.24
+  },
+  {
+   "id": "L101",
+   "text": "Giám định pháp y xác nhận. Đó chính là Lăng Tổ Thanh.",
+   "vi": "Giám định pháp y xác nhận. Đó chính là Lăng Tổ Thanh.",
+   "start": 425.29,
+   "end": 428.29
+  },
+  {
+   "id": "L102",
+   "text": "Tháng mười một năm hai nghìn hai mươi, vụ án được tuyên bố phá sau ba mươi năm.",
+   "vi": "Tháng mười một năm hai nghìn hai mươi, vụ án được tuyên bố phá sau ba mươi năm.",
+   "start": 429.33,
+   "end": 433.14
+  },
+  {
+   "id": "L103",
+   "text": "Người bị truy nã ba mươi năm, hóa ra đã chết trước đó sáu năm.",
+   "vi": "Người bị truy nã ba mươi năm, hóa ra đã chết trước đó sáu năm.",
+   "start": 434.19,
+   "end": 437.38
+  },
+  {
+   "id": "L104",
+   "text": "Hùng Mỗ Phi bị đưa ra xét xử tại thành phố Kim Hoa, tỉnh Chiết Giang.",
+   "vi": "Hùng Mỗ Phi bị đưa ra xét xử tại thành phố Kim Hoa, tỉnh Chiết Giang.",
+   "start": 438.43,
+   "end": 441.85
+  },
+  {
+   "id": "L105",
+   "text": "Lăng Tổ Thanh thì chưa từng bị bắt. Chưa từng đứng trước tòa.",
+   "vi": "Lăng Tổ Thanh thì chưa từng bị bắt. Chưa từng đứng trước tòa.",
+   "start": 443.5,
+   "end": 446.54
+  },
+  {
+   "id": "L106",
+   "text": "Phiên tòa duy nhất của vụ án này là dành cho người đã giết hắn.",
+   "vi": "Phiên tòa duy nhất của vụ án này là dành cho người đã giết hắn.",
+   "start": 447.59,
+   "end": 450.84
+  },
+  {
+   "id": "L107",
+   "text": "Ngày hai mươi bốn tháng hai năm hai nghìn hai mươi hai, tòa tuyên án.",
+   "vi": "Ngày hai mươi bốn tháng hai năm hai nghìn hai mươi hai, tòa tuyên án.",
+   "start": 451.89,
+   "end": 455.02
+  },
+  {
+   "id": "L108",
+   "text": "Hùng Mỗ Phi mười lăm năm tù vì tội cố ý giết người.",
+   "vi": "Hùng Mỗ Phi mười lăm năm tù vì tội cố ý giết người.",
+   "start": 456.07,
+   "end": 458.96
+  },
+  {
+   "id": "L109",
+   "text": "Cộng thêm bốn năm tước quyền chính trị.",
+   "vi": "Cộng thêm bốn năm tước quyền chính trị.",
+   "start": 460.01,
+   "end": 461.64
+  },
+  {
+   "id": "L110",
+   "text": "Tòa ghi nhận anh thành khẩn khai báo, tự nguyện nhận tội.",
+   "vi": "Tòa ghi nhận anh thành khẩn khai báo, tự nguyện nhận tội.",
+   "start": 462.69,
+   "end": 465.32
+  },
+  {
+   "id": "L111",
+   "text": "Anh cũng là người dẫn cảnh sát đến chỗ chôn hài cốt.",
+   "vi": "Anh cũng là người dẫn cảnh sát đến chỗ chôn hài cốt.",
+   "start": 466.37,
+   "end": 468.89
+  },
+  {
+   "id": "L112",
+   "text": "Và tòa cũng ghi nhận, người bị hại trong vụ này có lỗi.",
+   "vi": "Và tòa cũng ghi nhận, người bị hại trong vụ này có lỗi.",
+   "start": 469.94,
+   "end": 472.78
+  },
+  {
+   "id": "L113",
+   "text": "Hùng Mỗ Phi không kháng cáo. Bản án có hiệu lực.",
+   "vi": "Hùng Mỗ Phi không kháng cáo. Bản án có hiệu lực.",
+   "start": 473.83,
+   "end": 476.32
+  },
+  {
+   "id": "L114",
+   "text": "Hai đứa con nhỏ của anh được chị gái anh nuôi dưỡng.",
+   "vi": "Hai đứa con nhỏ của anh được chị gái anh nuôi dưỡng.",
+   "start": 477.37,
+   "end": 479.94
+  },
+  {
+   "id": "L115",
+   "text": "Anh lớn lên không có mẹ bên cạnh. Giờ con anh lớn lên không có cha.",
+   "vi": "Anh lớn lên không có mẹ bên cạnh. Giờ con anh lớn lên không có cha.",
+   "start": 480.99,
+   "end": 484.71
+  },
+  {
+   "id": "L116",
+   "text": "Còn ba nạn nhân ở Tiên Tung, tên đầy đủ đến nay vẫn chưa được công bố.",
+   "vi": "Còn ba nạn nhân ở Tiên Tung, tên đầy đủ đến nay vẫn chưa được công bố.",
+   "start": 485.76,
+   "end": 489.25
+  },
+  {
+   "id": "L117",
+   "text": "Đêm mùng bốn tháng sáu năm ấy, chuyện gì xảy ra trong căn nhà, vẫn là bí mật.",
+   "vi": "Đêm mùng bốn tháng sáu năm ấy, chuyện gì xảy ra trong căn nhà, vẫn là bí mật.",
+   "start": 490.3,
+   "end": 494.1
+  },
+  {
+   "id": "L118",
+   "text": "Ai đã giết kẻ giết người? Là cậu bé sáu tuổi năm nào.",
+   "vi": "Ai đã giết kẻ giết người? Là cậu bé sáu tuổi năm nào.",
+   "start": 495.15,
+   "end": 498.01
+  },
+  {
+   "id": "L119",
+   "text": "Một tấm ảnh nhỏ. Một cái tên mượn của người khác. Một cánh đồng sâu bốn, năm mét.",
+   "vi": "Một tấm ảnh nhỏ. Một cái tên mượn của người khác. Một cánh đồng sâu bốn, năm mét.",
+   "start": 499.06,
+   "end": 503.05
+  },
+  {
+   "id": "L120",
+   "text": "Có vụ án kết thúc bằng một phiên tòa. Vụ này kết thúc bằng một cái xẻng.",
+   "vi": "Có vụ án kết thúc bằng một phiên tòa. Vụ này kết thúc bằng một cái xẻng.",
+   "start": 504.1,
+   "end": 507.69
+  },
+  {
+   "id": "L121",
+   "text": "Theo bạn, mười lăm năm tù cho Hùng Mỗ Phi là nặng, hay là nhẹ?",
+   "vi": "Theo bạn, mười lăm năm tù cho Hùng Mỗ Phi là nặng, hay là nhẹ?",
+   "start": 508.74,
+   "end": 511.75
+  },
+  {
+   "id": "L122",
+   "text": "Bạn nghĩ sao? Để lại bình luận nhé.",
+   "vi": "Bạn nghĩ sao? Để lại bình luận nhé.",
+   "start": 512.8,
+   "end": 514.6
+  }
+ ],
+ "sources": [
+  "The Paper (Bành Phái) — thông báo công an Hàm Sơn, tháng 11/2020",
+  "Bản án tòa Kim Hoa, 24/02/2022"
+ ]
+}

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23ff5a4e'/><path d='M12 9l11 7-11 7z' fill='white'/></svg>">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/">
+    <span class="logo"><svg viewBox="0 0 24 24"><path d="M8 5.5l11 6.5-11 6.5z"/></svg></span>
+    <span><b>Video Studio</b><small id="repoName">đang tải…</small></span>
+  </a>
+  <div class="top-right">
+    <span class="live" id="live"><i></i><span id="liveText">Trực tiếp</span></span>
+    <button class="btn ghost sm" id="gearBtn" title="Cài đặt góp ý">⚙</button>
+    <button class="btn ghost sm" id="refreshBtn" title="Làm mới ngay">⟳</button>
+  </div>
+</header>
+<main id="app"></main>
+<div class="modal" id="modal" hidden>
+  <div class="modal-back" data-close></div>
+  <div class="modal-card" role="dialog" aria-modal="true">
+    <button class="x" data-close aria-label="Đóng">✕</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+<div class="toast" id="toast" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

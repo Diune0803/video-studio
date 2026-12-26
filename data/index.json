@@ -1,0 +1,205 @@
+{
+ "updated": "2026-12-26T11:47:41+0000",
+ "projects": [
+  {
+   "slug": "hanshan-1990-vi-demo-full",
+   "title": "Hàm Sơn 1990 — Ai đã giết kẻ giết người?",
+   "state": "running",
+   "stage": "render",
+   "updated": "2026-12-26T11:47:41+0000",
+   "created": "2026-12-26T10:25:31+0000",
+   "duration": 516.8,
+   "shots": 66,
+   "done": 21,
+   "thumb": "stills/s_001.jpg?v=ba5cfa140017",
+   "stages": [
+    {
+     "key": "voice",
+     "state": "done"
+    },
+    {
+     "key": "check",
+     "state": "done"
+    },
+    {
+     "key": "stills",
+     "state": "done"
+    },
+    {
+     "key": "render",
+     "state": "running"
+    },
+    {
+     "key": "audio",
+     "state": "todo"
+    },
+    {
+     "key": "final",
+     "state": "todo"
+    }
+   ],
+   "version": 4,
+   "mode": "horror"
+  },
+  {
+   "slug": "hanshan-1990-demo",
+   "title": "Hàm Sơn 1990 — Demo 1 phút (bản mới)",
+   "state": "done",
+   "stage": null,
+   "updated": "2026-12-26T10:11:39+0000",
+   "created": "2026-12-26T08:01:25+0000",
+   "duration": 60.3,
+   "shots": 7,
+   "done": 7,
+   "thumb": "thumb.jpg?v=12",
+   "stages": [
+    {
+     "key": "voice",
+     "state": "done"
+    },
+    {
+     "key": "check",
+     "state": "done"
+    },
+    {
+     "key": "stills",
+     "state": "done"
+    },
+    {
+     "key": "render",
+     "state": "done"
+    },
+    {
+     "key": "audio",
+     "state": "done"
+    },
+    {
+     "key": "final",
+     "state": "done"
+    }
+   ],
+   "version": 12,
+   "mode": "case"
+  },
+  {
+   "slug": "hanshan-1990-vi",
+   "title": "Hàm Sơn 1990 — Ai Đã Giết Kẻ Giết Người?",
+   "state": "done",
+   "stage": null,
+   "updated": "2026-12-25T13:14:52+0000",
+   "created": "2026-12-22T15:40:44+0000",
+   "duration": 612.58,
+   "shots": 88,
+   "done": 88,
+   "thumb": "thumb.jpg?v=14",
+   "stages": [
+    {
+     "key": "voice",
+     "state": "done"
+    },
+    {
+     "key": "check",
+     "state": "done"
+    },
+    {
+     "key": "stills",
+     "state": "done"
+    },
+    {
+     "key": "render",
+     "state": "done"
+    },
+    {
+     "key": "audio",
+     "state": "done"
+    },
+    {
+     "key": "final",
+     "state": "done"
+    }
+   ],
+   "version": 14,
+   "mode": "case"
+  },
+  {
+   "slug": "hanshan-1990-who-killed-the-killer",
+   "title": "Hanshan 1990 — Who Killed the Killer?",
+   "state": "done",
+   "stage": null,
+   "updated": "2026-12-06T12:32:28+0000",
+   "created": "2026-12-05T20:00:45+0000",
+   "duration": 778.98,
+   "shots": 378,
+   "done": 378,
+   "thumb": "thumb.jpg?v=20",
+   "stages": [
+    {
+     "key": "voice",
+     "state": "done"
+    },
+    {
+     "key": "check",
+     "state": "done"
+    },
+    {
+     "key": "stills",
+     "state": "done"
+    },
+    {
+     "key": "render",
+     "state": "done"
+    },
+    {
+     "key": "audio",
+     "state": "done"
+    },
+    {
+     "key": "final",
+     "state": "done"
+    }
+   ],
+   "version": 20,
+   "mode": "case"
+  },
+  {
+   "slug": "never-answer-the-banyan-tree",
+   "title": "Never Answer the Banyan Tree",
+   "state": "done",
+   "stage": null,
+   "updated": "2026-12-06T00:52:13+0700",
+   "created": "2026-12-05T23:53:30+0700",
+   "duration": 21.02,
+   "shots": 10,
+   "done": 10,
+   "thumb": "thumb.jpg?v=4",
+   "stages": [
+    {
+     "key": "voice",
+     "state": "done"
+    },
+    {
+     "key": "check",
+     "state": "done"
+    },
+    {
+     "key": "stills",
+     "state": "done"
+    },
+    {
+     "key": "render",
+     "state": "done"
+    },
+    {
+     "key": "audio",
+     "state": "done"
+    },
+    {
+     "key": "final",
+     "state": "done"
+    }
+   ],
+   "version": 4,
+   "mode": "horror"
+  }
+ ]
+}

@@ -1,0 +1,439 @@
+{
+ "slug": "hanshan-1990-demo",
+ "title": "Hàm Sơn 1990 — Demo 1 phút (bản mới)",
+ "engine": "stickman-kinh-di",
+ "created": "2026-12-26T08:01:25+0000",
+ "updated": "2026-12-26T10:11:39+0000",
+ "state": "done",
+ "stage": null,
+ "stages": [
+  {
+   "key": "voice",
+   "label": "Giọng đọc",
+   "state": "done",
+   "detail": "12 câu · 58s · vieneu-thien-minh"
+  },
+  {
+   "key": "check",
+   "label": "Kiểm tra kịch bản",
+   "state": "done",
+   "detail": "7 shot · 60.3s · không cảnh báo"
+  },
+  {
+   "key": "stills",
+   "label": "Ảnh xem trước",
+   "state": "done",
+   "detail": "7 ảnh"
+  },
+  {
+   "key": "render",
+   "label": "Render",
+   "state": "done",
+   "detail": "7/7 shot"
+  },
+  {
+   "key": "audio",
+   "label": "Âm thanh",
+   "state": "done",
+   "detail": "-14.5 LUFS · giọng nổi 13.8 dB"
+  },
+  {
+   "key": "final",
+   "label": "Xuất video",
+   "state": "done",
+   "detail": "Hàm Sơn 1990  Demo 1 phút bản mới.mp4 · 58 MB"
+  }
+ ],
+ "duration": 60.3,
+ "shots": [
+  {
+   "n": 1,
+   "start": 0.05,
+   "end": 10.61,
+   "set": "hs_demo_field",
+   "kind": "local_action",
+   "before": "cảnh sát bắt đầu đào, máy xúc nghỉ",
+   "after": "xẻng cắm đất xúc lên, máy xúc bắt đầu múc khi lời nhắc tới",
+   "text": "Tháng mười một năm hai nghìn hai mươi. Ngoài thành phố Nghĩa Ô, cảnh sát đào một cái hố suốt bảy mươi tiếng đồng hồ. Ba ngày, ba đêm. Đèn pha chiếu sáng cả cánh đồng. Máy xúc cứ gầu này nối gầu kia.",
+   "vi": "Tháng mười một năm hai nghìn hai mươi. Ngoài thành phố Nghĩa Ô, cảnh sát đào một cái hố suốt bảy mươi tiếng đồng hồ. Ba ngày, ba đêm. Đèn pha chiếu sáng cả cánh đồng. Máy xúc cứ gầu này nối gầu kia.",
+   "viWhole": true,
+   "lines": [
+    "D01",
+    "D02"
+   ],
+   "tension": 0.55,
+   "label": null,
+   "hash": "a03cef7219e3",
+   "still": "stills/s_001.jpg?v=a03cef7219e3",
+   "clip": "clips/c_001.mp4?v=a03cef7219e3",
+   "state": "done"
+  },
+  {
+   "n": 2,
+   "start": 10.61,
+   "end": 19.62,
+   "set": "hs_demo_field",
+   "kind": "local_action",
+   "before": "máy xúc đang múc, người đào quanh hố",
+   "after": "gầu chạm bao tải, cảnh sát ra hiệu dừng, mọi người khựng lại",
+   "text": "Hố sâu bốn, năm mét rồi mà vẫn chưa thấy gì. Cho đến khi gầu máy chạm phải một thứ không phải đất đá. Một bao tải. Bên ngoài còn bọc thêm một lớp ni lông.",
+   "vi": "Hố sâu bốn, năm mét rồi mà vẫn chưa thấy gì. Cho đến khi gầu máy chạm phải một thứ không phải đất đá. Một bao tải. Bên ngoài còn bọc thêm một lớp ni lông.",
+   "viWhole": true,
+   "lines": [
+    "D03",
+    "D04"
+   ],
+   "tension": 0.68,
+   "label": null,
+   "hash": "d4826eeadecd",
+   "still": "stills/s_002.jpg?v=d4826eeadecd",
+   "clip": "clips/c_002.mp4?v=d4826eeadecd",
+   "state": "done"
+  },
+  {
+   "n": 3,
+   "start": 19.62,
+   "end": 23.75,
+   "set": "hs_demo_field",
+   "kind": "local_action",
+   "before": "bao tải còn dưới hố, hai người cầm dây",
+   "after": "kéo bao lên miệng hố, mở ra, người kiểm tra giật mình",
+   "text": "Người ta kéo bao tải lên khỏi hố. Mở ra. Bên trong là hài cốt người.",
+   "vi": "Người ta kéo bao tải lên khỏi hố. Mở ra. Bên trong là hài cốt người.",
+   "viWhole": true,
+   "lines": [
+    "D05"
+   ],
+   "tension": 0.78,
+   "label": null,
+   "hash": "b155d1c903e0",
+   "still": "stills/s_003.jpg?v=b155d1c903e0",
+   "clip": "clips/c_003.mp4?v=b155d1c903e0",
+   "state": "done"
+  },
+  {
+   "n": 4,
+   "start": 23.75,
+   "end": 38.54,
+   "set": "hs_demo_board",
+   "kind": "local_action",
+   "before": "bảng hồ sơ ảnh Lăng, cảnh sát chỉ tay",
+   "after": "đóng dấu TRUY NÃ, Lăng đi khuất, lịch lật 1990 đến 2020",
+   "text": "Giám định xong, cảnh sát biết ngay đó là ai. Lăng Tổ Thanh. Ba mươi năm trước, hắn giết vợ cũ, giết luôn cha mẹ vợ. Ba mạng người. Rồi hắn biến mất. Cảnh sát truy nã hắn suốt ba mươi năm. Trong hồ sơ chỉ có một tấm ảnh đen trắng, bé bằng đốt ngón tay.",
+   "vi": "Giám định xong, cảnh sát biết ngay đó là ai. Lăng Tổ Thanh. Ba mươi năm trước, hắn giết vợ cũ, giết luôn cha mẹ vợ. Ba mạng người. Rồi hắn biến mất. Cảnh sát truy nã hắn suốt ba mươi năm. Trong hồ sơ chỉ có một tấm ảnh đen trắng, bé bằng đốt ngón tay.",
+   "viWhole": true,
+   "lines": [
+    "D06",
+    "D07",
+    "D08"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "fc7569869724",
+   "still": "stills/s_004.jpg?v=fc7569869724",
+   "clip": "clips/c_004.mp4?v=fc7569869724",
+   "state": "done"
+  },
+  {
+   "n": 5,
+   "start": 38.54,
+   "end": 44.81,
+   "set": "hs_yiwu",
+   "kind": "local_action",
+   "before": "phố Nghĩa Ô đông người",
+   "after": "Lăng ôm hàng đi giữa phố, mang tên người khác",
+   "text": "Ba mươi năm ấy, hắn không trốn trong rừng sâu. Hắn sống giữa phố xá đông người, mang tên của một người đàn ông khác.",
+   "vi": "Ba mươi năm ấy, hắn không trốn trong rừng sâu. Hắn sống giữa phố xá đông người, mang tên của một người đàn ông khác.",
+   "viWhole": true,
+   "lines": [
+    "D09"
+   ],
+   "tension": 0.38,
+   "label": null,
+   "hash": "b1a04ee2a4b7",
+   "still": "stills/s_005.jpg?v=b1a04ee2a4b7",
+   "clip": "clips/c_005.mp4?v=b1a04ee2a4b7",
+   "state": "done"
+  },
+  {
+   "n": 6,
+   "start": 44.81,
+   "end": 51.19,
+   "set": "hs_demo_field",
+   "kind": "local_action",
+   "before": "hố trống, bao tải đã kéo lên",
+   "after": "hai người khiêng một bao tải đi, cảnh sát cúi đầu",
+   "text": "Vậy mà khi cảnh sát tìm thấy hắn, hắn đã chết từ sáu năm trước. Chết rồi, còn bị chôn giấu dưới cánh đồng này.",
+   "vi": "Vậy mà khi cảnh sát tìm thấy hắn, hắn đã chết từ sáu năm trước. Chết rồi, còn bị chôn giấu dưới cánh đồng này.",
+   "viWhole": true,
+   "lines": [
+    "D10"
+   ],
+   "tension": 0.72,
+   "label": null,
+   "hash": "bdebf78759e3",
+   "still": "stills/s_006.jpg?v=bdebf78759e3",
+   "clip": "clips/c_006.mp4?v=bdebf78759e3",
+   "state": "done"
+  },
+  {
+   "n": 7,
+   "start": 51.19,
+   "end": 60.3,
+   "set": "hs_demo_field",
+   "kind": "local_action",
+   "before": "mọi người đứng quanh hố, bóng Lăng mờ",
+   "after": "bóng tan dần, câu hỏi ai đã giết kẻ giết người",
+   "text": "Kẻ giết người đã bị giết. Vậy ai là người giết hắn? Muốn hiểu chuyện gì đã xảy ra, phải quay lại ba mươi năm trước.",
+   "vi": "Kẻ giết người đã bị giết. Vậy ai là người giết hắn? Muốn hiểu chuyện gì đã xảy ra, phải quay lại ba mươi năm trước.",
+   "viWhole": true,
+   "lines": [
+    "D11",
+    "D12"
+   ],
+   "tension": 0.8,
+   "label": null,
+   "hash": "733238e0cbf4",
+   "still": "stills/s_007.jpg?v=733238e0cbf4",
+   "clip": "clips/c_007.mp4?v=733238e0cbf4",
+   "state": "done"
+  }
+ ],
+ "warnings": [],
+ "log": [
+  {
+   "t": "2026-12-26T08:02:02+0000",
+   "msg": "Bắt đầu lượt 2."
+  },
+  {
+   "t": "2026-12-26T08:02:03+0000",
+   "msg": "Chụp ảnh xem trước cho 7 shot…"
+  },
+  {
+   "t": "2026-12-26T08:03:08+0000",
+   "msg": "Dừng ở ảnh xem trước để duyệt storyboard."
+  },
+  {
+   "t": "2026-12-26T08:03:43+0000",
+   "msg": "Bắt đầu lượt 3."
+  },
+  {
+   "t": "2026-12-26T08:04:14+0000",
+   "msg": "Render 7/7 shot (các shot còn lại giữ nguyên)."
+  },
+  {
+   "t": "2026-12-26T08:05:37+0000",
+   "msg": "Bắt đầu lượt 4."
+  },
+  {
+   "t": "2026-12-26T08:06:21+0000",
+   "msg": "Render 7/7 shot (các shot còn lại giữ nguyên)."
+  },
+  {
+   "t": "2026-12-26T08:11:37+0000",
+   "msg": "Bắt đầu lượt 5."
+  },
+  {
+   "t": "2026-12-26T08:12:15+0000",
+   "msg": "Render 7/7 shot (các shot còn lại giữ nguyên)."
+  },
+  {
+   "t": "2026-12-26T08:28:06+0000",
+   "msg": "Xong video. Chờ duyệt."
+  },
+  {
+   "t": "2026-12-26T08:29:32+0000",
+   "msg": "Bắt đầu lượt 6."
+  },
+  {
+   "t": "2026-12-26T08:30:16+0000",
+   "msg": "Render 5/7 shot (các shot còn lại giữ nguyên)."
+  },
+  {
+   "t": "2026-12-26T08:41:49+0000",
+   "msg": "Xong video. Chờ duyệt."
+  },
+  {
+   "t": "2026-12-26T09:06:47+0000",
+   "msg": "Bắt đầu lượt 7."
+  },
+  {
+   "t": "2026-12-26T09:06:47+0000",
+   "msg": "Dừng: 7 cảnh báo: S1 thiếu 'motion' (trước → lộ dần → sau) | S2 thiếu 'motion' (trước → lộ dần → sau) | S3 thiếu 'motion' (trước → lộ dần → sau) | S4 thiếu 'motion' (trước → lộ dần → sau) | S5 thiếu 'motion' (trước → lộ dần → sau)"
+  },
+  {
+   "t": "2026-12-26T09:06:55+0000",
+   "msg": "Bắt đầu lượt 8."
+  },
+  {
+   "t": "2026-12-26T09:06:56+0000",
+   "msg": "Chụp ảnh xem trước cho 7 shot…"
+  },
+  {
+   "t": "2026-12-26T09:08:35+0000",
+   "msg": "Render 7/7 shot (các shot còn lại giữ nguyên)."
+  },
+  {
+   "t": "2026-12-26T09:13:50+0000",
+   "msg": "Bắt đầu lượt 9."
+  },
+  {
+   "t": "2026-12-26T09:13:50+0000",
+   "msg": "Chụp ảnh xem trước cho 7 shot…"
+  },
+  {
+   "t": "2026-12-26T09:15:12+0000",
+   "msg": "Render 7/7 shot (các shot còn lại giữ nguyên)."
+  },
+  {
+   "t": "2026-12-26T09:30:07+0000",
+   "msg": "Xong video. Chờ duyệt."
+  },
+  {
+   "t": "2026-12-26T09:32:24+0000",
+   "msg": "Bắt đầu lượt 10."
+  },
+  {
+   "t": "2026-12-26T09:32:24+0000",
+   "msg": "Chụp ảnh xem trước cho 2 shot…"
+  },
+  {
+   "t": "2026-12-26T09:33:39+0000",
+   "msg": "Render 3/7 shot (các shot còn lại giữ nguyên)."
+  },
+  {
+   "t": "2026-12-26T09:44:03+0000",
+   "msg": "Xong video. Chờ duyệt."
+  },
+  {
+   "t": "2026-12-26T09:49:34+0000",
+   "msg": "Bắt đầu lượt 11."
+  },
+  {
+   "t": "2026-12-26T09:49:34+0000",
+   "msg": "Chụp ảnh xem trước cho 2 shot…"
+  },
+  {
+   "t": "2026-12-26T09:50:58+0000",
+   "msg": "Render 2/7 shot (các shot còn lại giữ nguyên)."
+  },
+  {
+   "t": "2026-12-26T09:54:58+0000",
+   "msg": "Xong video. Chờ duyệt."
+  },
+  {
+   "t": "2026-12-26T09:57:42+0000",
+   "msg": "Bắt đầu lượt 12."
+  },
+  {
+   "t": "2026-12-26T09:57:42+0000",
+   "msg": "Chụp ảnh xem trước cho 6 shot…"
+  },
+  {
+   "t": "2026-12-26T09:59:06+0000",
+   "msg": "Render 6/7 shot (các shot còn lại giữ nguyên)."
+  },
+  {
+   "t": "2026-12-26T10:11:39+0000",
+   "msg": "Xong video. Chờ duyệt."
+  }
+ ],
+ "voice": "vieneu-thien-minh",
+ "lufs": -14.5,
+ "balance": 13.8,
+ "preview": "preview.mp4?v=12",
+ "thumb": "thumb.jpg?v=12",
+ "outfile": "/home/hatch/videos/hanshan-1990-demo/out/Hàm Sơn 1990  Demo 1 phút bản mới.mp4",
+ "version": 12,
+ "mode": "case",
+ "lines": [
+  {
+   "id": "D01",
+   "text": "Tháng mười một năm hai nghìn hai mươi. Ngoài thành phố Nghĩa Ô, cảnh sát đào một cái hố suốt bảy mươi tiếng đồng hồ.",
+   "vi": "Tháng mười một năm hai nghìn hai mươi. Ngoài thành phố Nghĩa Ô, cảnh sát đào một cái hố suốt bảy mươi tiếng đồng hồ.",
+   "start": 0.25,
+   "end": 5.48
+  },
+  {
+   "id": "D02",
+   "text": "Ba ngày, ba đêm. Đèn pha chiếu sáng cả cánh đồng. Máy xúc cứ gầu này nối gầu kia.",
+   "vi": "Ba ngày, ba đêm. Đèn pha chiếu sáng cả cánh đồng. Máy xúc cứ gầu này nối gầu kia.",
+   "start": 5.93,
+   "end": 10.31
+  },
+  {
+   "id": "D03",
+   "text": "Hố sâu bốn, năm mét rồi mà vẫn chưa thấy gì. Cho đến khi gầu máy chạm phải một thứ không phải đất đá.",
+   "vi": "Hố sâu bốn, năm mét rồi mà vẫn chưa thấy gì. Cho đến khi gầu máy chạm phải một thứ không phải đất đá.",
+   "start": 10.76,
+   "end": 15.98
+  },
+  {
+   "id": "D04",
+   "text": "Một bao tải. Bên ngoài còn bọc thêm một lớp ni lông.",
+   "vi": "Một bao tải. Bên ngoài còn bọc thêm một lớp ni lông.",
+   "start": 16.48,
+   "end": 19.22
+  },
+  {
+   "id": "D05",
+   "text": "Người ta kéo bao tải lên khỏi hố. Mở ra. Bên trong là hài cốt người.",
+   "vi": "Người ta kéo bao tải lên khỏi hố. Mở ra. Bên trong là hài cốt người.",
+   "start": 19.77,
+   "end": 23.3
+  },
+  {
+   "id": "D06",
+   "text": "Giám định xong, cảnh sát biết ngay đó là ai. Lăng Tổ Thanh.",
+   "vi": "Giám định xong, cảnh sát biết ngay đó là ai. Lăng Tổ Thanh.",
+   "start": 23.9,
+   "end": 27.05
+  },
+  {
+   "id": "D07",
+   "text": "Ba mươi năm trước, hắn giết vợ cũ, giết luôn cha mẹ vợ. Ba mạng người. Rồi hắn biến mất.",
+   "vi": "Ba mươi năm trước, hắn giết vợ cũ, giết luôn cha mẹ vợ. Ba mạng người. Rồi hắn biến mất.",
+   "start": 27.6,
+   "end": 32.14
+  },
+  {
+   "id": "D08",
+   "text": "Cảnh sát truy nã hắn suốt ba mươi năm. Trong hồ sơ chỉ có một tấm ảnh đen trắng, bé bằng đốt ngón tay.",
+   "vi": "Cảnh sát truy nã hắn suốt ba mươi năm. Trong hồ sơ chỉ có một tấm ảnh đen trắng, bé bằng đốt ngón tay.",
+   "start": 32.64,
+   "end": 38.19
+  },
+  {
+   "id": "D09",
+   "text": "Ba mươi năm ấy, hắn không trốn trong rừng sâu. Hắn sống giữa phố xá đông người, mang tên của một người đàn ông khác.",
+   "vi": "Ba mươi năm ấy, hắn không trốn trong rừng sâu. Hắn sống giữa phố xá đông người, mang tên của một người đàn ông khác.",
+   "start": 38.69,
+   "end": 44.41
+  },
+  {
+   "id": "D10",
+   "text": "Vậy mà khi cảnh sát tìm thấy hắn, hắn đã chết từ sáu năm trước. Chết rồi, còn bị chôn giấu dưới cánh đồng này.",
+   "vi": "Vậy mà khi cảnh sát tìm thấy hắn, hắn đã chết từ sáu năm trước. Chết rồi, còn bị chôn giấu dưới cánh đồng này.",
+   "start": 44.96,
+   "end": 50.74
+  },
+  {
+   "id": "D11",
+   "text": "Kẻ giết người đã bị giết. Vậy ai là người giết hắn?",
+   "vi": "Kẻ giết người đã bị giết. Vậy ai là người giết hắn?",
+   "start": 51.34,
+   "end": 54.14
+  },
+  {
+   "id": "D12",
+   "text": "Muốn hiểu chuyện gì đã xảy ra, phải quay lại ba mươi năm trước.",
+   "vi": "Muốn hiểu chuyện gì đã xảy ra, phải quay lại ba mươi năm trước.",
+   "start": 54.84,
+   "end": 58.1
+  }
+ ],
+ "sources": [
+  "The Paper (Bành Phái) — thông báo công an Hàm Sơn, tháng 11/2020",
+  "Bản án tòa Kim Hoa, 24/02/2022"
+ ]
+}
