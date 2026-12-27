@@ -1,0 +1,1085 @@
+{
+ "slug": "hanshan-1990-mau2",
+ "title": "Hàm Sơn 1990 — Mẫu 2 phút Thái Sơn",
+ "engine": "stickman-kinh-di",
+ "created": "2026-12-26T22:09:23+0000",
+ "updated": "2026-12-26T23:00:06+0000",
+ "state": "paused",
+ "stage": "render",
+ "stages": [
+  {
+   "key": "voice",
+   "label": "Giọng đọc",
+   "state": "done",
+   "detail": "21 câu · 123s · vieneu"
+  },
+  {
+   "key": "check",
+   "label": "Kiểm tra kịch bản",
+   "state": "done",
+   "detail": "40 shot · 124.4s · không cảnh báo"
+  },
+  {
+   "key": "stills",
+   "label": "Ảnh xem trước",
+   "state": "done",
+   "detail": "40 ảnh"
+  },
+  {
+   "key": "render",
+   "label": "Render",
+   "state": "paused",
+   "detail": "6/40 shot"
+  },
+  {
+   "key": "audio",
+   "label": "Âm thanh",
+   "state": "todo",
+   "detail": ""
+  },
+  {
+   "key": "final",
+   "label": "Xuất video",
+   "state": "todo",
+   "detail": ""
+  }
+ ],
+ "duration": 124.37,
+ "shots": [
+  {
+   "n": 1,
+   "start": 0.2,
+   "end": 3.93,
+   "set": "collage",
+   "kind": "state_reveal",
+   "before": "ảnh thật",
+   "after": "thẻ hồ sơ + ghi chú",
+   "text": "Tháng mười một năm hai nghìn hai mươi, ngoài thành phố Nghĩa Ô, cảnh sát",
+   "vi": "Tháng mười một năm hai nghìn hai mươi, ngoài thành phố Nghĩa Ô, cảnh sát đào một cái hố. Đào suốt gần bảy mươi tiếng đồng hồ.",
+   "viWhole": false,
+   "lines": [
+    "M01"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "530d382aa411",
+   "still": "stills/s_001.jpg?v=530d382aa411",
+   "clip": "clips/c_001.mp4?v=530d382aa411",
+   "state": "done"
+  },
+  {
+   "n": 2,
+   "start": 3.93,
+   "end": 8.71,
+   "set": "hs_demo_field",
+   "kind": "local_action",
+   "before": "hai người đào trong hố",
+   "after": "xẻng cắm đất xúc lên",
+   "text": "đào một cái hố. Đào suốt gần bảy mươi tiếng đồng hồ. Ba ngày ba đêm như thế.",
+   "vi": "Tháng mười một năm hai nghìn hai mươi, ngoài thành phố Nghĩa Ô, cảnh sát đào một cái hố. Đào suốt gần bảy mươi tiếng đồng hồ. Ba ngày ba đêm như thế. Đèn pha chiếu sáng cả cánh đồng, máy xúc cứ gầu này nối gầu kia.",
+   "viWhole": false,
+   "lines": [
+    "M01",
+    "M02"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "675a353c0e74",
+   "still": "stills/s_002.jpg?v=675a353c0e74",
+   "clip": "clips/c_002.mp4?v=675a353c0e74",
+   "state": "done"
+  },
+  {
+   "n": 3,
+   "start": 8.71,
+   "end": 10.61,
+   "set": "hs_demo_field",
+   "kind": "local_action",
+   "before": "cánh đồng đêm đèn pha",
+   "after": "luồng sáng đọng ở hố",
+   "text": "Đèn pha chiếu sáng cả cánh đồng,",
+   "vi": "Ba ngày ba đêm như thế. Đèn pha chiếu sáng cả cánh đồng, máy xúc cứ gầu này nối gầu kia.",
+   "viWhole": false,
+   "lines": [
+    "M02"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "79546e761109",
+   "still": "stills/s_003.jpg?v=79546e761109",
+   "clip": "clips/c_003.mp4?v=79546e761109",
+   "state": "done"
+  },
+  {
+   "n": 4,
+   "start": 10.61,
+   "end": 13.03,
+   "set": "cu_bucket",
+   "kind": "local_action",
+   "before": "gầu máy xúc trọn vẹn",
+   "after": "xúc đất đổ xuống",
+   "text": "máy xúc cứ gầu này nối gầu kia.",
+   "vi": "Ba ngày ba đêm như thế. Đèn pha chiếu sáng cả cánh đồng, máy xúc cứ gầu này nối gầu kia.",
+   "viWhole": false,
+   "lines": [
+    "M02"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "0e0fec6eddf9",
+   "still": "stills/s_004.jpg?v=0e0fec6eddf9",
+   "clip": "clips/c_004.mp4?v=0e0fec6eddf9",
+   "state": "done"
+  },
+  {
+   "n": 5,
+   "start": 13.03,
+   "end": 17.61,
+   "set": "hs_demo_field",
+   "kind": "local_action",
+   "before": "miệng hố sâu, người đào bên cạnh",
+   "after": "vẫn chưa thấy gì",
+   "text": "Hố sâu bốn, năm mét rồi mà vẫn chưa thấy gì. Cho đến khi gầu máy",
+   "vi": "Hố sâu bốn, năm mét rồi mà vẫn chưa thấy gì. Cho đến khi gầu máy chạm phải một thứ... không phải đất đá.",
+   "viWhole": false,
+   "lines": [
+    "M03"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "3ec86d31f34b",
+   "still": "stills/s_005.jpg?v=3ec86d31f34b",
+   "clip": null,
+   "state": "rendering"
+  },
+  {
+   "n": 6,
+   "start": 17.61,
+   "end": 20.39,
+   "set": "cu_bucket",
+   "kind": "local_action",
+   "before": "răng gầu chạm vật dưới đất",
+   "after": "gầu dừng lại rung nhẹ",
+   "text": "chạm phải một thứ... không phải đất đá.",
+   "vi": "Hố sâu bốn, năm mét rồi mà vẫn chưa thấy gì. Cho đến khi gầu máy chạm phải một thứ... không phải đất đá.",
+   "viWhole": false,
+   "lines": [
+    "M03"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "d2d30bf0c67f",
+   "still": "stills/s_006.jpg?v=d2d30bf0c67f",
+   "clip": null,
+   "state": "waiting"
+  },
+  {
+   "n": 7,
+   "start": 20.39,
+   "end": 23.09,
+   "set": "hs_demo_field",
+   "kind": "local_action",
+   "before": "bao tải nằm bên miệng hố, người đứng quanh",
+   "after": "một bao tải",
+   "text": "Một bao tải. Ngoài bao còn bọc thêm một lớp",
+   "vi": "Một bao tải. Ngoài bao còn bọc thêm một lớp ni lông nữa.",
+   "viWhole": false,
+   "lines": [
+    "M04"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "a3491a5f6430",
+   "still": "stills/s_007.jpg?v=a3491a5f6430",
+   "clip": "clips/c_007.mp4?v=a3491a5f6430",
+   "state": "done"
+  },
+  {
+   "n": 8,
+   "start": 23.09,
+   "end": 24.51,
+   "set": "cu_evidence",
+   "kind": "state_reveal",
+   "before": "bao tải bọc ni lông nếp nhăn bóng",
+   "after": "lớp ni lông ngoài bao",
+   "text": "ni lông nữa.",
+   "vi": "Một bao tải. Ngoài bao còn bọc thêm một lớp ni lông nữa.",
+   "viWhole": false,
+   "lines": [
+    "M04"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "deae82893cde",
+   "still": "stills/s_008.jpg?v=deae82893cde",
+   "clip": null,
+   "state": "waiting"
+  },
+  {
+   "n": 9,
+   "start": 24.51,
+   "end": 27.71,
+   "set": "hs_demo_field",
+   "kind": "local_action",
+   "before": "hai người kéo dây",
+   "after": "bao lên khỏi hố",
+   "text": "Người ta kéo bao lên khỏi hố, mở ra. Bên trong là",
+   "vi": "Người ta kéo bao lên khỏi hố, mở ra. Bên trong là hài cốt người.",
+   "viWhole": false,
+   "lines": [
+    "M05"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "c6ba7797e754",
+   "still": "stills/s_009.jpg?v=c6ba7797e754",
+   "clip": null,
+   "state": "waiting"
+  },
+  {
+   "n": 10,
+   "start": 27.71,
+   "end": 29.11,
+   "set": "hs_demo_field",
+   "kind": "local_action",
+   "before": "bao tải trên mặt đất, người cúi nhìn",
+   "after": "bên trong là hài cốt",
+   "text": "hài cốt người.",
+   "vi": "Người ta kéo bao lên khỏi hố, mở ra. Bên trong là hài cốt người.",
+   "viWhole": false,
+   "lines": [
+    "M05"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "e76fb8ab2aaf",
+   "still": "stills/s_010.jpg?v=e76fb8ab2aaf",
+   "clip": "clips/c_010.mp4?v=e76fb8ab2aaf",
+   "state": "done"
+  },
+  {
+   "n": 11,
+   "start": 29.11,
+   "end": 33.86,
+   "set": "hs_demo_board",
+   "kind": "local_action",
+   "before": "bảng hồ sơ, cảnh sát chỉ vào",
+   "after": "dấu truy nã đóng xuống",
+   "text": "Giám định xong, cảnh sát biết ngay đó là ai. Lăng Tổ Thanh.",
+   "vi": "Giám định xong, cảnh sát biết ngay đó là ai. Lăng Tổ Thanh.",
+   "viWhole": true,
+   "lines": [
+    "M06"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "f1238e6d6f3a",
+   "still": "stills/s_011.jpg?v=f1238e6d6f3a",
+   "clip": null,
+   "state": "rendering"
+  },
+  {
+   "n": 12,
+   "start": 33.86,
+   "end": 37.11,
+   "set": "hs_demo_board",
+   "kind": "local_action",
+   "before": "lịch truy nã trên bảng hồ sơ",
+   "after": "năm chạy ba mươi năm",
+   "text": "Cái tên này, cảnh sát đã tìm suốt ba mươi năm.",
+   "vi": "Cái tên này, cảnh sát đã tìm suốt ba mươi năm.",
+   "viWhole": true,
+   "lines": [
+    "M07"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "511d75cc56c2",
+   "still": "stills/s_012.jpg?v=511d75cc56c2",
+   "clip": null,
+   "state": "waiting"
+  },
+  {
+   "n": 13,
+   "start": 37.11,
+   "end": 42.97,
+   "set": "hs_demo_board",
+   "kind": "local_action",
+   "before": "cảnh sát so ảnh cũ trên bảng",
+   "after": "để ý người ở Nghĩa Ô",
+   "text": "Mãi tới năm hai nghìn hai mươi, một cảnh sát Hàm Sơn mới để ý: người đàn ông ở Nghĩa Ô kia, sao",
+   "vi": "Mãi tới năm hai nghìn hai mươi, một cảnh sát Hàm Sơn mới để ý: người đàn ông ở Nghĩa Ô kia, sao giống hệt tấm ảnh cũ.",
+   "viWhole": false,
+   "lines": [
+    "M17"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "9e6005b77ee6",
+   "still": "stills/s_013.jpg?v=9e6005b77ee6",
+   "clip": null,
+   "state": "waiting"
+  },
+  {
+   "n": 14,
+   "start": 42.97,
+   "end": 44.72,
+   "set": "cu_evidence",
+   "kind": "state_reveal",
+   "before": "tấm ảnh cũ đen trắng trọn vẹn",
+   "after": "giống hệt người kia",
+   "text": "giống hệt tấm ảnh cũ.",
+   "vi": "Mãi tới năm hai nghìn hai mươi, một cảnh sát Hàm Sơn mới để ý: người đàn ông ở Nghĩa Ô kia, sao giống hệt tấm ảnh cũ.",
+   "viWhole": false,
+   "lines": [
+    "M17"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "8f1c7ce3ca20",
+   "still": "stills/s_014.jpg?v=8f1c7ce3ca20",
+   "clip": null,
+   "state": "waiting"
+  },
+  {
+   "n": 15,
+   "start": 44.72,
+   "end": 47.34,
+   "set": "hs_xihouse",
+   "kind": "local_action",
+   "before": "nhà vợ cũ ở Hàm Sơn năm 1990",
+   "after": "hắn bước ra khỏi nhà",
+   "text": "Ba mươi năm trước, ở huyện Hàm Sơn, hắn",
+   "vi": "Ba mươi năm trước, ở huyện Hàm Sơn, hắn giết vợ cũ. Rồi giết luôn cha mẹ vợ.",
+   "viWhole": false,
+   "lines": [
+    "M08"
+   ],
+   "tension": 0.7,
+   "label": null,
+   "hash": "6efd33efbe0e",
+   "still": "stills/s_015.jpg?v=6efd33efbe0e",
+   "clip": null,
+   "state": "waiting"
+  },
+  {
+   "n": 16,
+   "start": 47.34,
+   "end": 50.29,
+   "set": "hs_xihouse",
+   "kind": "local_action",
+   "before": "hắn trọn người trước nhà, mặt chìm bóng",
+   "after": "giết vợ cũ rồi cha mẹ vợ",
+   "text": "giết vợ cũ. Rồi giết luôn cha mẹ vợ.",
+   "vi": "Ba mươi năm trước, ở huyện Hàm Sơn, hắn giết vợ cũ. Rồi giết luôn cha mẹ vợ.",
+   "viWhole": false,
+   "lines": [
+    "M08"
+   ],
+   "tension": 0.85,
+   "label": null,
+   "hash": "87c2816d625d",
+   "still": "stills/s_016.jpg?v=87c2816d625d",
+   "clip": null,
+   "state": "waiting"
+  },
+  {
+   "n": 17,
+   "start": 50.29,
+   "end": 53.05,
+   "set": "hs_xihouse",
+   "kind": "local_action",
+   "before": "ngôi nhà đêm, hắn bỏ đi xa dần",
+   "after": "ba mạng người trong một đêm",
+   "text": "Ba mạng người, trong một đêm. Xong rồi hắn",
+   "vi": "Ba mạng người, trong một đêm. Xong rồi hắn biến mất, không để lại dấu vết gì.",
+   "viWhole": false,
+   "lines": [
+    "M09"
+   ],
+   "tension": 0.8,
+   "label": null,
+   "hash": "7397dd1c6a14",
+   "still": "stills/s_017.jpg?v=7397dd1c6a14",
+   "clip": null,
+   "state": "waiting"
+  },
+  {
+   "n": 18,
+   "start": 53.05,
+   "end": 55.72,
+   "set": "hs_road",
+   "kind": "local_action",
+   "before": "hắn đi xa trên đường đêm",
+   "after": "biến mất không dấu vết",
+   "text": "biến mất, không để lại dấu vết gì.",
+   "vi": "Ba mạng người, trong một đêm. Xong rồi hắn biến mất, không để lại dấu vết gì.",
+   "viWhole": false,
+   "lines": [
+    "M09"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "e1bcd8362bc3",
+   "still": "stills/s_018.jpg?v=e1bcd8362bc3",
+   "clip": null,
+   "state": "waiting"
+  },
+  {
+   "n": 19,
+   "start": 55.72,
+   "end": 60.28,
+   "set": "hs_xiroom",
+   "kind": "local_action",
+   "before": "hai đứa trẻ trong phòng ăn trống",
+   "after": "sang nhà hàng xóm ăn cơm",
+   "text": "Đêm hắn ra tay, hai đứa con của vợ cũ, một đứa sáu tuổi, một đứa",
+   "vi": "Đêm hắn ra tay, hai đứa con của vợ cũ, một đứa sáu tuổi, một đứa tám tuổi, phải sang nhà hàng xóm ăn cơm.",
+   "viWhole": false,
+   "lines": [
+    "M18"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "b1333177c6b1",
+   "still": "stills/s_019.jpg?v=b1333177c6b1",
+   "clip": null,
+   "state": "waiting"
+  },
+  {
+   "n": 20,
+   "start": 60.28,
+   "end": 63.4,
+   "set": "hs_xihouse",
+   "kind": "local_action",
+   "before": "hai đứa trẻ đi sang nhà hàng xóm",
+   "after": "một đứa sáu, một đứa tám tuổi",
+   "text": "tám tuổi, phải sang nhà hàng xóm ăn cơm.",
+   "vi": "Đêm hắn ra tay, hai đứa con của vợ cũ, một đứa sáu tuổi, một đứa tám tuổi, phải sang nhà hàng xóm ăn cơm.",
+   "viWhole": false,
+   "lines": [
+    "M18"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "373f4ded76e5",
+   "still": "stills/s_020.jpg?v=373f4ded76e5",
+   "clip": null,
+   "state": "waiting"
+  },
+  {
+   "n": 21,
+   "start": 63.4,
+   "end": 66.92,
+   "set": "hs_demo_board",
+   "kind": "local_action",
+   "before": "cảnh sát trước bảng hồ sơ truy nã",
+   "after": "năm này qua năm khác",
+   "text": "Cảnh sát truy nã hắn năm này qua năm khác.",
+   "vi": "Cảnh sát truy nã hắn năm này qua năm khác. Trong hồ sơ chỉ có một tấm ảnh đen trắng, bé bằng đốt ngón tay.",
+   "viWhole": false,
+   "lines": [
+    "M10"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "3e2227fa03c3",
+   "still": "stills/s_021.jpg?v=3e2227fa03c3",
+   "clip": null,
+   "state": "waiting"
+  },
+  {
+   "n": 22,
+   "start": 66.92,
+   "end": 69.1,
+   "set": "cu_evidence",
+   "kind": "state_reveal",
+   "before": "tấm ảnh đen trắng duy nhất trong hồ sơ",
+   "after": "mặt hắn lúc còn trẻ",
+   "text": "Trong hồ sơ chỉ có một tấm ảnh đen trắng,",
+   "vi": "Cảnh sát truy nã hắn năm này qua năm khác. Trong hồ sơ chỉ có một tấm ảnh đen trắng, bé bằng đốt ngón tay.",
+   "viWhole": false,
+   "lines": [
+    "M10"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "5974266ae025",
+   "still": "stills/s_022.jpg?v=5974266ae025",
+   "clip": null,
+   "state": "waiting"
+  },
+  {
+   "n": 23,
+   "start": 69.1,
+   "end": 71.04,
+   "set": "cu_hand",
+   "kind": "state_reveal",
+   "before": "tay cầm tấm ảnh nhỏ",
+   "after": "bé bằng đốt ngón tay",
+   "text": "bé bằng đốt ngón tay.",
+   "vi": "Cảnh sát truy nã hắn năm này qua năm khác. Trong hồ sơ chỉ có một tấm ảnh đen trắng, bé bằng đốt ngón tay.",
+   "viWhole": false,
+   "lines": [
+    "M10"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "7b5767fd2a8c",
+   "still": "stills/s_023.jpg?v=7b5767fd2a8c",
+   "clip": null,
+   "state": "waiting"
+  },
+  {
+   "n": 24,
+   "start": 71.04,
+   "end": 73.53,
+   "set": "hs_demo_board",
+   "kind": "local_action",
+   "before": "cảnh sát nhìn tấm ảnh trẻ trên bảng",
+   "after": "ba mươi năm sau mặt đã khác",
+   "text": "Tấm ảnh trong hồ sơ chụp từ lúc hắn còn trẻ.",
+   "vi": "Tấm ảnh trong hồ sơ chụp từ lúc hắn còn trẻ. Ba mươi năm sau, mặt người ta đã khác hẳn rồi.",
+   "viWhole": false,
+   "lines": [
+    "M19"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "8fa4babc1774",
+   "still": "stills/s_024.jpg?v=8fa4babc1774",
+   "clip": null,
+   "state": "waiting"
+  },
+  {
+   "n": 25,
+   "start": 73.53,
+   "end": 78.4,
+   "set": "hs_yiwu",
+   "kind": "local_action",
+   "before": "hắn nay đi giữa phố Nghĩa Ô",
+   "after": "mặt đã khác hẳn ba mươi năm sau",
+   "text": "Ba mươi năm sau, mặt người ta đã khác hẳn rồi. Bạn thử nghĩ xem,",
+   "vi": "Tấm ảnh trong hồ sơ chụp từ lúc hắn còn trẻ. Ba mươi năm sau, mặt người ta đã khác hẳn rồi. Bạn thử nghĩ xem, chỉ với tấm ảnh đó, tìm một người giữa biển người thì tìm kiểu gì?",
+   "viWhole": false,
+   "lines": [
+    "M19",
+    "M11"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "c59a40e048b9",
+   "still": "stills/s_025.jpg?v=c59a40e048b9",
+   "clip": null,
+   "state": "waiting"
+  },
+  {
+   "n": 26,
+   "start": 78.4,
+   "end": 81.16,
+   "set": "cu_face",
+   "kind": "hold",
+   "before": "mặt cảnh sát đầu và vai",
+   "after": "thắc mắc tìm kiểu gì",
+   "text": "chỉ với tấm ảnh đó, tìm một người giữa biển người thì",
+   "vi": "Bạn thử nghĩ xem, chỉ với tấm ảnh đó, tìm một người giữa biển người thì tìm kiểu gì?",
+   "viWhole": false,
+   "lines": [
+    "M11"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "61c2460f3b54",
+   "still": "stills/s_026.jpg?v=61c2460f3b54",
+   "clip": null,
+   "state": "waiting"
+  },
+  {
+   "n": 27,
+   "start": 81.16,
+   "end": 82.39,
+   "set": "hs_yiwu",
+   "kind": "local_action",
+   "before": "phố Nghĩa Ô đông người",
+   "after": "biển người",
+   "text": "tìm kiểu gì?",
+   "vi": "Bạn thử nghĩ xem, chỉ với tấm ảnh đó, tìm một người giữa biển người thì tìm kiểu gì?",
+   "viWhole": false,
+   "lines": [
+    "M11"
+   ],
+   "tension": 0.45,
+   "label": null,
+   "hash": "b46ffb3c2d4d",
+   "still": "stills/s_027.jpg?v=b46ffb3c2d4d",
+   "clip": null,
+   "state": "waiting"
+  },
+  {
+   "n": 28,
+   "start": 82.39,
+   "end": 86.15,
+   "set": "collage",
+   "kind": "state_reveal",
+   "before": "ảnh thật",
+   "after": "thẻ hồ sơ + ghi chú",
+   "text": "Vậy mà ba mươi năm ấy, hắn không trốn trong rừng sâu. Hắn",
+   "vi": "Vậy mà ba mươi năm ấy, hắn không trốn trong rừng sâu. Hắn sống giữa phố xá đông người ở Nghĩa Ô.",
+   "viWhole": false,
+   "lines": [
+    "M12"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "206f71ec63d2",
+   "still": "stills/s_028.jpg?v=206f71ec63d2",
+   "clip": null,
+   "state": "waiting"
+  },
+  {
+   "n": 29,
+   "start": 86.15,
+   "end": 88.57,
+   "set": "hs_yiwu",
+   "kind": "local_action",
+   "before": "hắn ôm hàng đi giữa phố",
+   "after": "sống giữa phố xá đông người",
+   "text": "sống giữa phố xá đông người ở Nghĩa Ô.",
+   "vi": "Vậy mà ba mươi năm ấy, hắn không trốn trong rừng sâu. Hắn sống giữa phố xá đông người ở Nghĩa Ô.",
+   "viWhole": false,
+   "lines": [
+    "M12"
+   ],
+   "tension": 0.45,
+   "label": null,
+   "hash": "6bf9ae10f1ae",
+   "still": "stills/s_029.jpg?v=6bf9ae10f1ae",
+   "clip": null,
+   "state": "waiting"
+  },
+  {
+   "n": 30,
+   "start": 88.57,
+   "end": 90.71,
+   "set": "hs_hukou",
+   "kind": "state_reveal",
+   "before": "cuốn sổ hộ khẩu trọn vẹn",
+   "after": "tên của người đàn ông khác",
+   "text": "Hắn mang tên của một người đàn ông khác,",
+   "vi": "Hắn mang tên của một người đàn ông khác, sống trong nhà người ta, như thể là chủ nhà thật.",
+   "viWhole": false,
+   "lines": [
+    "M13"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "3b866d8a1f70",
+   "still": "stills/s_030.jpg?v=3b866d8a1f70",
+   "clip": null,
+   "state": "waiting"
+  },
+  {
+   "n": 31,
+   "start": 90.71,
+   "end": 94.3,
+   "set": "hs_yiwuroom",
+   "kind": "local_action",
+   "before": "hắn ngồi trong nhà người ta",
+   "after": "như thể là chủ nhà thật",
+   "text": "sống trong nhà người ta, như thể là chủ nhà thật.",
+   "vi": "Hắn mang tên của một người đàn ông khác, sống trong nhà người ta, như thể là chủ nhà thật.",
+   "viWhole": false,
+   "lines": [
+    "M13"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "f8e59ccb778f",
+   "still": "stills/s_031.jpg?v=f8e59ccb778f",
+   "clip": null,
+   "state": "waiting"
+  },
+  {
+   "n": 32,
+   "start": 94.3,
+   "end": 97.0,
+   "set": "hs_yiwuroom",
+   "kind": "local_action",
+   "before": "hắn đứng trong nhà doạ nạt",
+   "after": "người trong nhà kể lại",
+   "text": "Người trong nhà kể lại, hắn hay doạ: tao đã",
+   "vi": "Người trong nhà kể lại, hắn hay doạ: tao đã giết cả nhà vợ cũ, đứa nào chống lại, tao giết cả nhà.",
+   "viWhole": false,
+   "lines": [
+    "M20"
+   ],
+   "tension": 0.8,
+   "label": null,
+   "hash": "426304ca8b7f",
+   "still": "stills/s_032.jpg?v=426304ca8b7f",
+   "clip": null,
+   "state": "waiting"
+  },
+  {
+   "n": 33,
+   "start": 97.0,
+   "end": 98.84,
+   "set": "cu_face",
+   "kind": "hold",
+   "before": "mặt hắn đầu và vai",
+   "after": "lời doạ giết cả nhà",
+   "text": "giết cả nhà vợ cũ, đứa nào",
+   "vi": "Người trong nhà kể lại, hắn hay doạ: tao đã giết cả nhà vợ cũ, đứa nào chống lại, tao giết cả nhà.",
+   "viWhole": false,
+   "lines": [
+    "M20"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "c16890e4353f",
+   "still": "stills/s_033.jpg?v=c16890e4353f",
+   "clip": null,
+   "state": "waiting"
+  },
+  {
+   "n": 34,
+   "start": 98.84,
+   "end": 101.28,
+   "set": "hs_yiwuroom",
+   "kind": "local_action",
+   "before": "hắn đứng giữa nhà, người nhà lùi lại",
+   "after": "đứa nào chống lại tao giết cả nhà",
+   "text": "chống lại, tao giết cả nhà.",
+   "vi": "Người trong nhà kể lại, hắn hay doạ: tao đã giết cả nhà vợ cũ, đứa nào chống lại, tao giết cả nhà.",
+   "viWhole": false,
+   "lines": [
+    "M20"
+   ],
+   "tension": 0.85,
+   "label": null,
+   "hash": "b2184b3d1996",
+   "still": "stills/s_034.jpg?v=b2184b3d1996",
+   "clip": null,
+   "state": "waiting"
+  },
+  {
+   "n": 35,
+   "start": 101.28,
+   "end": 106.52,
+   "set": "hs_demo_field",
+   "kind": "local_action",
+   "before": "cảnh sát nhìn bao tải bên hố",
+   "after": "hắn đã chết sáu năm trước",
+   "text": "Cho đến khi cảnh sát lần ra được hắn, thì hắn đã chết từ sáu năm trước.",
+   "vi": "Cho đến khi cảnh sát lần ra được hắn, thì hắn đã chết từ sáu năm trước.",
+   "viWhole": true,
+   "lines": [
+    "M14"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "977898c49c5f",
+   "still": "stills/s_035.jpg?v=977898c49c5f",
+   "clip": null,
+   "state": "waiting"
+  },
+  {
+   "n": 36,
+   "start": 106.52,
+   "end": 110.68,
+   "set": "hs_demo_field",
+   "kind": "local_action",
+   "before": "cánh đồng đêm, bao tải trên mặt đất",
+   "after": "sáu năm không ai biết",
+   "text": "Sáu năm trời, không ai biết hắn nằm ngay dưới cánh đồng ấy, trong một",
+   "vi": "Sáu năm trời, không ai biết hắn nằm ngay dưới cánh đồng ấy, trong một bao tải bọc ni lông.",
+   "viWhole": false,
+   "lines": [
+    "M21"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "e52e2f172a45",
+   "still": "stills/s_036.jpg?v=e52e2f172a45",
+   "clip": null,
+   "state": "waiting"
+  },
+  {
+   "n": 37,
+   "start": 110.68,
+   "end": 112.72,
+   "set": "cu_evidence",
+   "kind": "state_reveal",
+   "before": "bao tải bọc ni lông trọn vẹn",
+   "after": "sáu năm dưới cánh đồng",
+   "text": "bao tải bọc ni lông.",
+   "vi": "Sáu năm trời, không ai biết hắn nằm ngay dưới cánh đồng ấy, trong một bao tải bọc ni lông.",
+   "viWhole": false,
+   "lines": [
+    "M21"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "780288d70761",
+   "still": "stills/s_037.jpg?v=780288d70761",
+   "clip": null,
+   "state": "waiting"
+  },
+  {
+   "n": 38,
+   "start": 112.72,
+   "end": 117.66,
+   "set": "hs_demo_board",
+   "kind": "local_action",
+   "before": "cảnh sát trước bảng hồ sơ",
+   "after": "kẻ giết người đã bị giết",
+   "text": "Kẻ giết người, hoá ra đã bị giết. Vậy ai là người giết hắn?",
+   "vi": "Kẻ giết người, hoá ra đã bị giết. Vậy ai là người giết hắn?",
+   "viWhole": true,
+   "lines": [
+    "M15"
+   ],
+   "tension": 0.8,
+   "label": null,
+   "hash": "f395cd8b4dff",
+   "still": "stills/s_038.jpg?v=f395cd8b4dff",
+   "clip": null,
+   "state": "waiting"
+  },
+  {
+   "n": 39,
+   "start": 117.66,
+   "end": 121.86,
+   "set": "collage",
+   "kind": "state_reveal",
+   "before": "ảnh thật",
+   "after": "thẻ hồ sơ + ghi chú",
+   "text": "Muốn hiểu chuyện gì đã xảy ra, phải quay lại ba mươi năm trước, về cái",
+   "vi": "Muốn hiểu chuyện gì đã xảy ra, phải quay lại ba mươi năm trước, về cái đêm ở Hàm Sơn.",
+   "viWhole": false,
+   "lines": [
+    "M16"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "028811f27f23",
+   "still": "stills/s_039.jpg?v=028811f27f23",
+   "clip": null,
+   "state": "waiting"
+  },
+  {
+   "n": 40,
+   "start": 121.86,
+   "end": 124.37,
+   "set": "hs_xihouse",
+   "kind": "local_action",
+   "before": "ngôi nhà ở Hàm Sơn trong đêm",
+   "after": "quay lại cái đêm năm 1990",
+   "text": "đêm ở Hàm Sơn.",
+   "vi": "Muốn hiểu chuyện gì đã xảy ra, phải quay lại ba mươi năm trước, về cái đêm ở Hàm Sơn.",
+   "viWhole": false,
+   "lines": [
+    "M16"
+   ],
+   "tension": 0.6,
+   "label": null,
+   "hash": "854708ae54c5",
+   "still": "stills/s_040.jpg?v=854708ae54c5",
+   "clip": null,
+   "state": "waiting"
+  }
+ ],
+ "warnings": [],
+ "log": [
+  {
+   "t": "2026-12-26T22:09:23+0000",
+   "msg": "Bắt đầu lượt 1."
+  },
+  {
+   "t": "2026-12-26T22:09:23+0000",
+   "msg": "Chụp ảnh xem trước cho 40 shot…"
+  },
+  {
+   "t": "2026-12-26T22:10:54+0000",
+   "msg": "Render 40/40 shot (các shot còn lại giữ nguyên)."
+  },
+  {
+   "t": "2026-12-26T22:18:26+0000",
+   "msg": "Hết thời gian của lượt này: 4/40 shot đã xong. Chạy lại `studio submit` để làm tiếp."
+  },
+  {
+   "t": "2026-12-26T22:56:03+0000",
+   "msg": "Bắt đầu lượt 2."
+  },
+  {
+   "t": "2026-12-26T22:56:48+0000",
+   "msg": "Render 36/40 shot (các shot còn lại giữ nguyên)."
+  },
+  {
+   "t": "2026-12-26T23:00:06+0000",
+   "msg": "Hết thời gian của lượt này: 6/40 shot đã xong. Chạy lại `studio submit` để làm tiếp."
+  }
+ ],
+ "voice": "vieneu",
+ "lufs": null,
+ "balance": null,
+ "preview": null,
+ "thumb": null,
+ "outfile": null,
+ "version": 2,
+ "mode": "case",
+ "lines": [
+  {
+   "id": "M01",
+   "text": "Tháng mười một năm hai nghìn hai mươi, ngoài thành phố Nghĩa Ô, cảnh sát đào một cái hố. Đào suốt gần bảy mươi tiếng đồng hồ.",
+   "vi": "Tháng mười một năm hai nghìn hai mươi, ngoài thành phố Nghĩa Ô, cảnh sát đào một cái hố. Đào suốt gần bảy mươi tiếng đồng hồ.",
+   "start": 0.25,
+   "end": 6.91
+  },
+  {
+   "id": "M02",
+   "text": "Ba ngày ba đêm như thế. Đèn pha chiếu sáng cả cánh đồng, máy xúc cứ gầu này nối gầu kia.",
+   "vi": "Ba ngày ba đêm như thế. Đèn pha chiếu sáng cả cánh đồng, máy xúc cứ gầu này nối gầu kia.",
+   "start": 7.31,
+   "end": 12.68
+  },
+  {
+   "id": "M03",
+   "text": "Hố sâu bốn, năm mét rồi mà vẫn chưa thấy gì. Cho đến khi gầu máy chạm phải một thứ... không phải đất đá.",
+   "vi": "Hố sâu bốn, năm mét rồi mà vẫn chưa thấy gì. Cho đến khi gầu máy chạm phải một thứ... không phải đất đá.",
+   "start": 13.13,
+   "end": 19.79
+  },
+  {
+   "id": "M04",
+   "text": "Một bao tải. Ngoài bao còn bọc thêm một lớp ni lông nữa.",
+   "vi": "Một bao tải. Ngoài bao còn bọc thêm một lớp ni lông nữa.",
+   "start": 20.49,
+   "end": 23.81
+  },
+  {
+   "id": "M05",
+   "text": "Người ta kéo bao lên khỏi hố, mở ra. Bên trong là hài cốt người.",
+   "vi": "Người ta kéo bao lên khỏi hố, mở ra. Bên trong là hài cốt người.",
+   "start": 24.61,
+   "end": 28.51
+  },
+  {
+   "id": "M06",
+   "text": "Giám định xong, cảnh sát biết ngay đó là ai. Lăng Tổ Thanh.",
+   "vi": "Giám định xong, cảnh sát biết ngay đó là ai. Lăng Tổ Thanh.",
+   "start": 29.21,
+   "end": 33.06
+  },
+  {
+   "id": "M07",
+   "text": "Cái tên này, cảnh sát đã tìm suốt ba mươi năm.",
+   "vi": "Cái tên này, cảnh sát đã tìm suốt ba mươi năm.",
+   "start": 33.96,
+   "end": 36.71
+  },
+  {
+   "id": "M17",
+   "text": "Mãi tới năm hai nghìn hai mươi, một cảnh sát Hàm Sơn mới để ý: người đàn ông ở Nghĩa Ô kia, sao giống hệt tấm ảnh cũ.",
+   "vi": "Mãi tới năm hai nghìn hai mươi, một cảnh sát Hàm Sơn mới để ý: người đàn ông ở Nghĩa Ô kia, sao giống hệt tấm ảnh cũ.",
+   "start": 37.21,
+   "end": 44.32
+  },
+  {
+   "id": "M08",
+   "text": "Ba mươi năm trước, ở huyện Hàm Sơn, hắn giết vợ cũ. Rồi giết luôn cha mẹ vợ.",
+   "vi": "Ba mươi năm trước, ở huyện Hàm Sơn, hắn giết vợ cũ. Rồi giết luôn cha mẹ vợ.",
+   "start": 44.82,
+   "end": 49.94
+  },
+  {
+   "id": "M09",
+   "text": "Ba mạng người, trong một đêm. Xong rồi hắn biến mất, không để lại dấu vết gì.",
+   "vi": "Ba mạng người, trong một đêm. Xong rồi hắn biến mất, không để lại dấu vết gì.",
+   "start": 50.39,
+   "end": 55.02
+  },
+  {
+   "id": "M18",
+   "text": "Đêm hắn ra tay, hai đứa con của vợ cũ, một đứa sáu tuổi, một đứa tám tuổi, phải sang nhà hàng xóm ăn cơm.",
+   "vi": "Đêm hắn ra tay, hai đứa con của vợ cũ, một đứa sáu tuổi, một đứa tám tuổi, phải sang nhà hàng xóm ăn cơm.",
+   "start": 55.82,
+   "end": 62.8
+  },
+  {
+   "id": "M10",
+   "text": "Cảnh sát truy nã hắn năm này qua năm khác. Trong hồ sơ chỉ có một tấm ảnh đen trắng, bé bằng đốt ngón tay.",
+   "vi": "Cảnh sát truy nã hắn năm này qua năm khác. Trong hồ sơ chỉ có một tấm ảnh đen trắng, bé bằng đốt ngón tay.",
+   "start": 63.5,
+   "end": 70.69
+  },
+  {
+   "id": "M19",
+   "text": "Tấm ảnh trong hồ sơ chụp từ lúc hắn còn trẻ. Ba mươi năm sau, mặt người ta đã khác hẳn rồi.",
+   "vi": "Tấm ảnh trong hồ sơ chụp từ lúc hắn còn trẻ. Ba mươi năm sau, mặt người ta đã khác hẳn rồi.",
+   "start": 71.14,
+   "end": 76.86
+  },
+  {
+   "id": "M11",
+   "text": "Bạn thử nghĩ xem, chỉ với tấm ảnh đó, tìm một người giữa biển người thì tìm kiểu gì?",
+   "vi": "Bạn thử nghĩ xem, chỉ với tấm ảnh đó, tìm một người giữa biển người thì tìm kiểu gì?",
+   "start": 77.36,
+   "end": 81.99
+  },
+  {
+   "id": "M12",
+   "text": "Vậy mà ba mươi năm ấy, hắn không trốn trong rừng sâu. Hắn sống giữa phố xá đông người ở Nghĩa Ô.",
+   "vi": "Vậy mà ba mươi năm ấy, hắn không trốn trong rừng sâu. Hắn sống giữa phố xá đông người ở Nghĩa Ô.",
+   "start": 82.49,
+   "end": 88.22
+  },
+  {
+   "id": "M13",
+   "text": "Hắn mang tên của một người đàn ông khác, sống trong nhà người ta, như thể là chủ nhà thật.",
+   "vi": "Hắn mang tên của một người đàn ông khác, sống trong nhà người ta, như thể là chủ nhà thật.",
+   "start": 88.67,
+   "end": 93.8
+  },
+  {
+   "id": "M20",
+   "text": "Người trong nhà kể lại, hắn hay doạ: tao đã giết cả nhà vợ cũ, đứa nào chống lại, tao giết cả nhà.",
+   "vi": "Người trong nhà kể lại, hắn hay doạ: tao đã giết cả nhà vợ cũ, đứa nào chống lại, tao giết cả nhà.",
+   "start": 94.4,
+   "end": 100.68
+  },
+  {
+   "id": "M14",
+   "text": "Cho đến khi cảnh sát lần ra được hắn, thì hắn đã chết từ sáu năm trước.",
+   "vi": "Cho đến khi cảnh sát lần ra được hắn, thì hắn đã chết từ sáu năm trước.",
+   "start": 101.38,
+   "end": 105.82
+  },
+  {
+   "id": "M21",
+   "text": "Sáu năm trời, không ai biết hắn nằm ngay dưới cánh đồng ấy, trong một bao tải bọc ni lông.",
+   "vi": "Sáu năm trời, không ai biết hắn nằm ngay dưới cánh đồng ấy, trong một bao tải bọc ni lông.",
+   "start": 106.62,
+   "end": 112.02
+  },
+  {
+   "id": "M15",
+   "text": "Kẻ giết người, hoá ra đã bị giết. Vậy ai là người giết hắn?",
+   "vi": "Kẻ giết người, hoá ra đã bị giết. Vậy ai là người giết hắn?",
+   "start": 112.82,
+   "end": 116.86
+  },
+  {
+   "id": "M16",
+   "text": "Muốn hiểu chuyện gì đã xảy ra, phải quay lại ba mươi năm trước, về cái đêm ở Hàm Sơn.",
+   "vi": "Muốn hiểu chuyện gì đã xảy ra, phải quay lại ba mươi năm trước, về cái đêm ở Hàm Sơn.",
+   "start": 117.76,
+   "end": 122.97
+  }
+ ],
+ "sources": [
+  "The Paper — thông báo công an Hàm Sơn, tháng 11/2020",
+  "Bản án tòa Kim Hoa, 24/02/2022"
+ ],
+ "lang": "vi"
+}
